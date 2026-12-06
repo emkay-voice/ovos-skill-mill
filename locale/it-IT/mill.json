@@ -1,0 +1,157 @@
+{
+ "lang": "it",
+ "title": "Mulino",
+ "names": [
+  "mulino",
+  "filetto",
+  "il gioco del mulino",
+  "tria",
+  "nine men's morris"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "per bambini"
+  ],
+  "hard": [
+   "difficile"
+  ]
+ },
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo fare",
+  "regole"
+ ],
+ "where_mine": [
+  "dove sono le mie pedine",
+  "le mie pedine",
+  "dove sono io"
+ ],
+ "where_yours": [
+  "dove sono le tue pedine",
+  "le tue pedine",
+  "dove sei"
+ ],
+ "repeat": [
+  "ripeti",
+  "dillo ancora",
+  "cosa hai fatto",
+  "qual era la tua mossa",
+  "la tua mossa"
+ ],
+ "status_q": [
+  "quante pedine",
+  "punteggio",
+  "come sto andando",
+  "stato"
+ ],
+ "quit": [
+  "smetti di giocare",
+  "esci dal gioco",
+  "voglio smettere",
+  "metti in pausa il gioco",
+  "ferma il gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall'inizio",
+  "nuova partita"
+ ],
+ "say": {
+  "intro": "Benvenuto al Mulino!",
+  "welcome_back": "Bentornato al Mulino.",
+  "bye": "La partita è salvata. Di' gioca a Mulino per continuare.",
+  "list": "{items} e {last}",
+  "none": "nessuna",
+  "rules": "Tu giochi il bianco, io il nero, e cominci tu. I punti sono numerati da 1 a 24, riga per riga, come sullo schermo. Prima mettiamo le nostre nove pedine, una alla volta. Poi le spostiamo lungo le linee. Tre in fila fanno un mulino, e allora si toglie una pedina all'altro. Giochi su una scacchiera vera? Allora sposta le mie pedine come dico io.",
+  "your_place": "Hai ancora {hand} pedine da mettere. Dove ne metti una?",
+  "your_move": "Tocca a te: di' da dove a dove, per esempio da 7 a 8.",
+  "your_fly": "Ti restano tre pedine, quindi puoi volare: di' da dove a un qualsiasi punto libero.",
+  "you_can_fly": "Ti restano tre pedine - adesso puoi volare su qualsiasi punto libero.",
+  "i_place": [
+   "Metto su {to}.",
+   "Prendo {to}."
+  ],
+  "i_move": "Sposto da {frm} a {to}.",
+  "i_take": "Mulino! Ti tolgo la pedina su {take}.",
+  "you_mill": "Un mulino! Quale mia pedina togli?",
+  "you_took": "Mi togli la pedina su {p}.",
+  "not_empty": "{p} non è libero.",
+  "not_yours": "Su {p} non c'è una tua pedina.",
+  "not_mine": "Su {p} non c'è una mia pedina.",
+  "not_neighbour": "{frm} e {to} non sono vicini - spostati lungo una linea fino al punto successivo.",
+  "cannot_take_mill": "La mia pedina su {p} è in un mulino, non puoi toglierla. Togline un'altra.",
+  "say_point": "Di' un punto da 1 a 24.",
+  "say_from_to": "Di' da dove a dove, per esempio da 7 a 8.",
+  "status": "Tu hai {you} pedine, io ne ho {me}.",
+  "yours_are": "Le tue pedine sono su {points}.",
+  "mine_are": "Le mie pedine sono su {points}.",
+  "won": [
+   "Hai vinto! Ben giocato - non posso più muovere.",
+   "Hai vinto! Un vero maestro del mulino."
+  ],
+  "lost": "Ho vinto! È stata una bella partita - di' nuova partita per un'altra.",
+  "draw": "Cinquanta mosse senza togliere pedine - è patta.",
+  "help": "Mettere: di' un punto, per esempio 7. Spostare: di' da dove a dove, per esempio da 7 a 8. Togliere: dopo un mulino di' quale mia pedina togli. Puoi anche chiedere dove sono le mie pedine, dove sono le tue, o qual era la mia mossa."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "to_place": "da mettere",
+  "your_turn": "Tocca a te",
+  "take": "Togli una pedina!",
+  "won": "Hai vinto!",
+  "lost": "Emkay ha vinto",
+  "draw": "Patta"
+ },
+ "store": {
+  "name": "Mulino",
+  "description": "Il gioco del mulino contro Emkay con la voce. Metti le tue nove pedine, spostale lungo le linee, fai mulini e togli le pedine di Emkay. I punti sono numerati da 1 a 24 - gioca sullo schermo, o sulla tua tavola mentre Emkay dice le sue mosse. Di' \"gioca a Mulino\".",
+  "examples": [
+   "gioca a Mulino",
+   "7",
+   "da 7 a 8",
+   "togli 15",
+   "dove sono le tue pedine",
+   "qual era la tua mossa",
+   "gioca a un Mulino facile",
+   "smetti di giocare"
+  ]
+ },
+ "cp": {
+  "title": "Mulino",
+  "game": "La partita",
+  "none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+  "playing": "La partita è in corso.",
+  "play": "Gioca sul dispositivo",
+  "started": "Parte sul dispositivo.",
+  "reset": "Ricomincia",
+  "was_reset": "La partita salvata è stata eliminata.",
+  "confirm_reset": "Eliminare la partita salvata?",
+  "stop": "Ferma la partita",
+  "settings": "Impostazioni",
+  "pictures": "Mostra immagini",
+  "layout": "Orientamento dello schermo",
+  "layout_auto": "Come sta lo schermo",
+  "layout_portrait": "Verticale",
+  "layout_landscape": "Orizzontale",
+  "pieces": "Pedine (tu – Emkay)",
+  "level": "Livello"
+ },
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole"
+ ],
+ "rules_heading": "Regole",
+ "rules_page": [
+  "Tu giochi il bianco, Emkay il nero, e cominci tu. I punti sono numerati da 1 a 24, come sullo schermo.",
+  "Prima ognuno mette nove pedine, una alla volta, su punti liberi: di' un punto, per esempio 7.",
+  "Poi si sposta una pedina lungo una linea al punto libero successivo: di' da 7 a 8.",
+  "Tre in fila fanno un mulino: togli una pedina all'altro - non una di un mulino, a meno che lo siano tutte.",
+  "Con tre pedine si può volare su qualsiasi punto libero.",
+  "Meno di tre pedine, o nessuna mossa, perde. Cinquanta mosse senza togliere pedine è patta.",
+  "Su una tavola vera: sposta le pedine di Emkay come dice."
+ ]
+}

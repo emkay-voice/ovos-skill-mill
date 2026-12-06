@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kvarn",
+  "description": "Kvarnspel mot Emkay med rösten. Lägg dina nio pjäser, flytta dem längs linjerna, bygg kvarnar och ta Emkays pjäser. Punkterna är numrerade 1 till 24 - spela på skärmen, eller på ditt eget bräde medan Emkay säger sina drag. Säg \"spela Kvarn\".",
+  "examples": [
+    "spela Kvarn",
+    "7",
+    "från 7 till 8",
+    "ta 15",
+    "var är dina pjäser",
+    "vad var ditt drag",
+    "spela en lätt Kvarn",
+    "sluta spela"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}

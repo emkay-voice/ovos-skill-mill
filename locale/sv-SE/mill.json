@@ -1,0 +1,158 @@
+{
+ "lang": "sv",
+ "title": "Kvarn",
+ "names": [
+  "kvarn",
+  "kvarnspel",
+  "kvarnspelet",
+  "nine men's morris"
+ ],
+ "levels": {
+  "easy": [
+   "lätt",
+   "enkel",
+   "för barn"
+  ],
+  "hard": [
+   "svår",
+   "svårt"
+  ]
+ },
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag göra",
+  "regler"
+ ],
+ "where_mine": [
+  "var är mina pjäser",
+  "mina pjäser",
+  "var är jag"
+ ],
+ "where_yours": [
+  "var är dina pjäser",
+  "dina pjäser",
+  "var är du"
+ ],
+ "repeat": [
+  "upprepa",
+  "säg det igen",
+  "vad gjorde du",
+  "vad var ditt drag",
+  "ditt drag"
+ ],
+ "status_q": [
+  "hur många pjäser",
+  "ställningen",
+  "hur går det",
+  "status"
+ ],
+ "quit": [
+  "sluta spela",
+  "avsluta spelet",
+  "jag vill sluta",
+  "pausa spelet",
+  "stoppa spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "say": {
+  "intro": "Välkommen till Kvarn!",
+  "welcome_back": "Välkommen tillbaka till Kvarn.",
+  "bye": "Spelet är sparat. Säg spela Kvarn för att fortsätta.",
+  "list": "{items} och {last}",
+  "none": "inga",
+  "rules": "Du spelar vit, jag spelar svart, och du börjar. Punkterna är numrerade 1 till 24, rad för rad, som på skärmen. Först lägger vi våra nio pjäser, en i taget. Sedan flyttar vi dem längs linjerna. Tre i rad är en kvarn, och då tar man en av den andres pjäser. Spelar du på ett riktigt bräde? Flytta då mina pjäser som jag säger.",
+  "your_place": "Du har {hand} pjäser kvar att lägga. Var lägger du en?",
+  "your_move": "Ditt drag: säg varifrån och vart, till exempel från 7 till 8.",
+  "your_fly": "Du har tre pjäser kvar, så du får flyga: säg varifrån och till vilken tom punkt som helst.",
+  "you_can_fly": "Du har tre pjäser kvar - nu får du flyga till vilken tom punkt som helst.",
+  "i_place": [
+   "Jag lägger på {to}.",
+   "Jag tar {to}."
+  ],
+  "i_move": "Jag flyttar från {frm} till {to}.",
+  "i_take": "Kvarn! Jag tar din pjäs på {take}.",
+  "you_mill": "En kvarn! Vilken av mina pjäser tar du?",
+  "you_took": "Du tar min pjäs på {p}.",
+  "not_empty": "{p} är inte tom.",
+  "not_yours": "Du har ingen pjäs på {p}.",
+  "not_mine": "Jag har ingen pjäs på {p}.",
+  "not_neighbour": "{frm} och {to} ligger inte bredvid varandra - flytta längs en linje till nästa punkt.",
+  "cannot_take_mill": "Min pjäs på {p} står i en kvarn, den får du inte ta. Ta en annan.",
+  "say_point": "Säg en punkt från 1 till 24.",
+  "say_from_to": "Säg varifrån och vart, till exempel från 7 till 8.",
+  "status": "Du har {you} pjäser, jag har {me}.",
+  "yours_are": "Dina pjäser står på {points}.",
+  "mine_are": "Mina pjäser står på {points}.",
+  "won": [
+   "Du vann! Bra spelat - jag kan inte flytta mer.",
+   "Du vann! En riktig kvarnmästare."
+  ],
+  "lost": "Jag vann! Det var ett bra parti - säg nytt spel för ett till.",
+  "draw": "Femtio drag utan att någon pjäs tagits - det är oavgjort.",
+  "help": "Lägga: säg en punkt, till exempel 7. Flytta: säg varifrån och vart, till exempel från 7 till 8. Ta: efter en kvarn säger du vilken av mina pjäser du tar. Du kan också fråga var mina pjäser är, var dina är, eller vad mitt drag var."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "to_place": "att lägga",
+  "your_turn": "Din tur",
+  "take": "Ta en pjäs!",
+  "won": "Du vann!",
+  "lost": "Emkay vann",
+  "draw": "Oavgjort"
+ },
+ "store": {
+  "name": "Kvarn",
+  "description": "Kvarnspel mot Emkay med rösten. Lägg dina nio pjäser, flytta dem längs linjerna, bygg kvarnar och ta Emkays pjäser. Punkterna är numrerade 1 till 24 - spela på skärmen, eller på ditt eget bräde medan Emkay säger sina drag. Säg \"spela Kvarn\".",
+  "examples": [
+   "spela Kvarn",
+   "7",
+   "från 7 till 8",
+   "ta 15",
+   "var är dina pjäser",
+   "vad var ditt drag",
+   "spela en lätt Kvarn",
+   "sluta spela"
+  ]
+ },
+ "cp": {
+  "title": "Kvarn",
+  "game": "Spelet",
+  "none": "Inget sparat spel – säg spela för att starta ett.",
+  "playing": "Spelet pågår nu.",
+  "play": "Spela på enheten",
+  "started": "Det startar på enheten.",
+  "reset": "Börja om",
+  "was_reset": "Det sparade spelet är borta.",
+  "confirm_reset": "Släng det sparade spelet?",
+  "stop": "Stoppa spelet",
+  "settings": "Inställningar",
+  "pictures": "Visa bilder",
+  "layout": "Skärmens riktning",
+  "layout_auto": "Som skärmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggande",
+  "pieces": "Pjäser (du – Emkay)",
+  "level": "Nivå"
+ },
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du spelar vit, Emkay spelar svart, och du börjar. Punkterna är numrerade 1 till 24, som på skärmen.",
+  "Först lägger var och en nio pjäser, en i taget, på tomma punkter: säg en punkt, till exempel 7.",
+  "Sedan flyttar man en pjäs längs en linje till nästa tomma punkt: säg från 7 till 8.",
+  "Tre i rad är en kvarn: ta en av den andres pjäser - inte en i en kvarn, om inte alla är det.",
+  "Med tre pjäser kvar får man flyga till vilken tom punkt som helst.",
+  "Färre än tre pjäser, eller inget drag, förlorar. Femtio drag utan att en pjäs tas är oavgjort.",
+  "På ett riktigt bräde: flytta Emkays pjäser som den säger."
+ ]
+}

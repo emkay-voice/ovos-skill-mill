@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Molino",
+  "description": "El juego del molino contra Emkay con la voz. Coloca tus nueve fichas, muévelas por las líneas, haz molinos y quita las fichas de Emkay. Los puntos están numerados del 1 al 24 - juega en la pantalla, o en tu propio tablero mientras Emkay dice sus jugadas. Di \"juega al Molino\".",
+  "examples": [
+    "juega al Molino",
+    "7",
+    "de 7 a 8",
+    "quita la 15",
+    "dónde están tus fichas",
+    "cuál fue tu jugada",
+    "juega a un Molino fácil",
+    "deja de jugar"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}

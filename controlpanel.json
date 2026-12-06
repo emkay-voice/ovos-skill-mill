@@ -1,0 +1,100 @@
+{
+ "controlpanel": 1,
+ "id": "mill",
+ "title": "mill.title",
+ "group": "everyday",
+ "order": 76,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.mill.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "mill.intro"
+  },
+  {
+   "type": "text",
+   "text": "mill.rules"
+  },
+  {
+   "type": "status",
+   "heading": "mill.game",
+   "query": "ovos.mill.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "mill.none",
+     "when": "!saved"
+    },
+    {
+     "text": "mill.playing",
+     "when": "playing"
+    },
+    {
+     "label": "mill.pieces",
+     "value": "{pieces}",
+     "when": "saved"
+    },
+    {
+     "label": "mill.level",
+     "value": "{level}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "mill.play",
+     "send": "ovos.mill.start",
+     "done": "mill.started",
+     "when": "!playing"
+    },
+    {
+     "label": "mill.reset",
+     "send": "ovos.mill.reset",
+     "done": "mill.was_reset",
+     "when": "saved",
+     "confirm": "mill.confirm_reset"
+    },
+    {
+     "label": "mill.stop",
+     "send": "ovos.mill.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "mill.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "mill.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "layout",
+     "label": "mill.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "mill.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "mill.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "mill.layout_landscape"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

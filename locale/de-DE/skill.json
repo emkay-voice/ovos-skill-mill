@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Mühle",
+  "description": "Mühle gegen Emkay per Stimme. Setze deine neun Steine, ziehe sie entlang der Linien, baue Mühlen und nimm Emkays Steine. Die Punkte sind von 1 bis 24 nummeriert - spiel auf dem Bildschirm oder auf deinem eigenen Brett, während Emkay seine Züge ansagt. Sag \"spiele Mühle\".",
+  "examples": [
+    "spiele Mühle",
+    "7",
+    "von 7 nach 8",
+    "nimm 15",
+    "wo sind deine Steine",
+    "was war dein Zug",
+    "spiele eine leichte Mühle",
+    "hör auf zu spielen"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}

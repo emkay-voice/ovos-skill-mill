@@ -1,0 +1,158 @@
+{
+ "lang": "pt",
+ "title": "Trilha",
+ "names": [
+  "trilha",
+  "jogo da trilha",
+  "moinho",
+  "nine men's morris"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para crianças"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que eu faço",
+  "regras"
+ ],
+ "where_mine": [
+  "onde estão minhas peças",
+  "minhas peças",
+  "onde estou"
+ ],
+ "where_yours": [
+  "onde estão suas peças",
+  "suas peças",
+  "onde você está"
+ ],
+ "repeat": [
+  "repita",
+  "diga de novo",
+  "o que você fez",
+  "qual foi sua jogada",
+  "sua jogada"
+ ],
+ "status_q": [
+  "quantas peças",
+  "placar",
+  "como estou",
+  "situação"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "pare o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do começo",
+  "novo jogo"
+ ],
+ "say": {
+  "intro": "Bem-vindo à Trilha!",
+  "welcome_back": "Bem-vindo de volta à Trilha.",
+  "bye": "O jogo está salvo. Diga jogar Trilha para continuar.",
+  "list": "{items} e {last}",
+  "none": "nenhuma",
+  "rules": "Você joga com as brancas, eu com as pretas, e você começa. Os pontos são numerados de 1 a 24, fileira por fileira, como na tela. Primeiro colocamos nossas nove peças, uma de cada vez. Depois as movemos pelas linhas. Três em linha é uma trilha, e então se tira uma peça do outro. Está jogando num tabuleiro de verdade? Então mova minhas peças como eu disser.",
+  "your_place": "Você tem {hand} peças para colocar. Onde coloca uma?",
+  "your_move": "Sua jogada: diga de onde para onde, por exemplo de 7 para 8.",
+  "your_fly": "Você tem três peças, então pode voar: diga de onde para qualquer ponto vazio.",
+  "you_can_fly": "Você tem três peças - agora pode voar para qualquer ponto vazio.",
+  "i_place": [
+   "Coloco no {to}.",
+   "Fico com o {to}."
+  ],
+  "i_move": "Movo do {frm} para o {to}.",
+  "i_take": "Trilha! Tiro sua peça do {take}.",
+  "you_mill": "Uma trilha! Qual peça minha você tira?",
+  "you_took": "Você tira minha peça do {p}.",
+  "not_empty": "O {p} não está vazio.",
+  "not_yours": "Não há peça sua no {p}.",
+  "not_mine": "Não há peça minha no {p}.",
+  "not_neighbour": "{frm} e {to} não ficam lado a lado - mova por uma linha até o próximo ponto.",
+  "cannot_take_mill": "Minha peça do {p} está numa trilha, você não pode tirá-la. Tire outra.",
+  "say_point": "Diga um ponto de 1 a 24.",
+  "say_from_to": "Diga de onde para onde, por exemplo de 7 para 8.",
+  "status": "Você tem {you} peças, eu tenho {me}.",
+  "yours_are": "Suas peças estão em {points}.",
+  "mine_are": "Minhas peças estão em {points}.",
+  "won": [
+   "Você ganhou! Muito bem jogado - não consigo mais me mover.",
+   "Você ganhou! Um verdadeiro mestre da trilha."
+  ],
+  "lost": "Eu ganhei! Foi um bom jogo - diga novo jogo para outro.",
+  "draw": "Cinquenta jogadas sem tirar nenhuma peça - é empate.",
+  "help": "Colocar: diga um ponto, por exemplo 7. Mover: diga de onde para onde, por exemplo de 7 para 8. Tirar: depois de uma trilha, diga qual peça minha você tira. Você também pode perguntar onde estão minhas peças, onde estão as suas, ou qual foi minha jogada."
+ },
+ "panel": {
+  "you": "Você",
+  "emkay": "Emkay",
+  "to_place": "para colocar",
+  "your_turn": "Sua vez",
+  "take": "Tire uma peça!",
+  "won": "Você ganhou!",
+  "lost": "Emkay ganhou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Trilha",
+  "description": "Trilha contra a Emkay com a voz. Coloque suas nove peças, mova-as pelas linhas, faça trilhas e tire as peças da Emkay. Os pontos são numerados de 1 a 24 - jogue na tela, ou no seu próprio tabuleiro enquanto a Emkay diz suas jogadas. Diga \"jogar Trilha\".",
+  "examples": [
+   "jogar Trilha",
+   "7",
+   "de 7 para 8",
+   "tire a 15",
+   "onde estão suas peças",
+   "qual foi sua jogada",
+   "jogar uma Trilha fácil",
+   "parar de jogar"
+  ]
+ },
+ "cp": {
+  "title": "Trilha",
+  "game": "O jogo",
+  "none": "Nenhum jogo salvo – diga jogar para começar um.",
+  "playing": "O jogo está em andamento.",
+  "play": "Jogar no aparelho",
+  "started": "Começa no aparelho.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo salvo foi apagado.",
+  "confirm_reset": "Apagar o jogo salvo?",
+  "stop": "Parar o jogo",
+  "settings": "Configurações",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação da tela",
+  "layout_auto": "Como a tela está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "pieces": "Peças (você – Emkay)",
+  "level": "Nível"
+ },
+ "rules_q": [
+  "mostre as regras",
+  "quais são as regras",
+  "as regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Você joga com as brancas, a Emkay com as pretas, e você começa. Os pontos são numerados de 1 a 24, como na tela.",
+  "Primeiro cada um coloca nove peças, uma de cada vez, em pontos vazios: diga um ponto, por exemplo 7.",
+  "Depois se move uma peça por uma linha até o próximo ponto vazio: diga de 7 para 8.",
+  "Três em linha é uma trilha: tire uma peça do outro - não uma de uma trilha, a menos que todas estejam.",
+  "Com três peças, pode-se voar para qualquer ponto vazio.",
+  "Menos de três peças, ou nenhuma jogada, perde. Cinquenta jogadas sem tirar peça é empate.",
+  "Num tabuleiro de verdade: mova as peças da Emkay como ela disser."
+ ]
+}

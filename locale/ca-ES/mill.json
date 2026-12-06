@@ -1,0 +1,159 @@
+{
+ "lang": "ca",
+ "title": "Marro",
+ "names": [
+  "marro",
+  "joc del marro",
+  "el marro",
+  "molí",
+  "nine men's morris"
+ ],
+ "levels": {
+  "easy": [
+   "fàcil",
+   "facil",
+   "per a nens"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "help": [
+  "ajuda",
+  "com es juga",
+  "què he de fer",
+  "regles"
+ ],
+ "where_mine": [
+  "on són les meves fitxes",
+  "les meves fitxes",
+  "on soc"
+ ],
+ "where_yours": [
+  "on són les teves fitxes",
+  "les teves fitxes",
+  "on ets"
+ ],
+ "repeat": [
+  "repeteix",
+  "torna-ho a dir",
+  "què has fet",
+  "quina ha estat la teva jugada",
+  "la teva jugada"
+ ],
+ "status_q": [
+  "quantes fitxes",
+  "marcador",
+  "com vaig",
+  "estat"
+ ],
+ "quit": [
+  "deixa de jugar",
+  "surt del joc",
+  "vull parar",
+  "posa el joc en pausa",
+  "para el joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "des del principi",
+  "joc nou"
+ ],
+ "say": {
+  "intro": "Benvingut al Marro!",
+  "welcome_back": "Benvingut de nou al Marro.",
+  "bye": "La partida està desada. Digues juga al Marro per continuar.",
+  "list": "{items} i {last}",
+  "none": "cap",
+  "rules": "Tu jugues amb blanques, jo amb negres, i comences tu. Els punts estan numerats de l'1 al 24, fila per fila, com a la pantalla. Primer col·loquem les nostres nou fitxes, una a una. Després les movem per les línies. Tres en línia és un marro, i llavors es treu una fitxa de l'altre. Jugues en un tauler de veritat? Doncs mou les meves fitxes com jo digui.",
+  "your_place": "Et queden {hand} fitxes per col·locar. On en poses una?",
+  "your_move": "La teva jugada: digues d'on a on, per exemple de 7 a 8.",
+  "your_fly": "Et queden tres fitxes, així que pots saltar: digues d'on a qualsevol punt lliure.",
+  "you_can_fly": "Et queden tres fitxes - ara pots saltar a qualsevol punt lliure.",
+  "i_place": [
+   "Col·loco a {to}.",
+   "Em quedo {to}."
+  ],
+  "i_move": "Moc de {frm} a {to}.",
+  "i_take": "Marro! Et trec la fitxa de {take}.",
+  "you_mill": "Un marro! Quina fitxa meva treus?",
+  "you_took": "Em treus la fitxa de {p}.",
+  "not_empty": "{p} no està lliure.",
+  "not_yours": "No tens cap fitxa a {p}.",
+  "not_mine": "No tinc cap fitxa a {p}.",
+  "not_neighbour": "{frm} i {to} no estan junts - mou-te per una línia fins al punt següent.",
+  "cannot_take_mill": "La meva fitxa de {p} és en un marro, no la pots treure. Treu-ne una altra.",
+  "say_point": "Digues un punt de l'1 al 24.",
+  "say_from_to": "Digues d'on a on, per exemple de 7 a 8.",
+  "status": "Tu tens {you} fitxes, jo en tinc {me}.",
+  "yours_are": "Les teves fitxes són a {points}.",
+  "mine_are": "Les meves fitxes són a {points}.",
+  "won": [
+   "Has guanyat! Ben jugat - ja no puc moure.",
+   "Has guanyat! Un autèntic mestre del marro."
+  ],
+  "lost": "He guanyat! Ha estat una bona partida - digues joc nou per una altra.",
+  "draw": "Cinquanta jugades sense treure cap fitxa - és empat.",
+  "help": "Col·locar: digues un punt, per exemple 7. Moure: digues d'on a on, per exemple de 7 a 8. Treure: després d'un marro, digues quina fitxa meva treus. També pots preguntar on són les meves fitxes, on són les teves, o quina ha estat la meva jugada."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "to_place": "per col·locar",
+  "your_turn": "Et toca",
+  "take": "Treu una fitxa!",
+  "won": "Has guanyat!",
+  "lost": "L'Emkay ha guanyat",
+  "draw": "Empat"
+ },
+ "store": {
+  "name": "Marro",
+  "description": "El joc del marro contra l'Emkay amb la veu. Col·loca les teves nou fitxes, mou-les per les línies, fes marros i treu les fitxes de l'Emkay. Els punts estan numerats de l'1 al 24 - juga a la pantalla, o al teu propi tauler mentre l'Emkay diu les seves jugades. Digues \"juga al Marro\".",
+  "examples": [
+   "juga al Marro",
+   "7",
+   "de 7 a 8",
+   "treu la 15",
+   "on són les teves fitxes",
+   "quina ha estat la teva jugada",
+   "juga a un Marro fàcil",
+   "deixa de jugar"
+  ]
+ },
+ "cp": {
+  "title": "Marro",
+  "game": "La partida",
+  "none": "No hi ha cap partida desada – digues juga per començar-ne una.",
+  "playing": "La partida està en curs.",
+  "play": "Juga al dispositiu",
+  "started": "Comença al dispositiu.",
+  "reset": "Torna a començar",
+  "was_reset": "La partida desada s'ha esborrat.",
+  "confirm_reset": "Esborrar la partida desada?",
+  "stop": "Para la partida",
+  "settings": "Configuració",
+  "pictures": "Mostra imatges",
+  "layout": "Orientació de la pantalla",
+  "layout_auto": "Segons la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horitzontal",
+  "pieces": "Fitxes (tu – Emkay)",
+  "level": "Nivell"
+ },
+ "rules_q": [
+  "mostra les regles",
+  "quines són les regles",
+  "les regles"
+ ],
+ "rules_heading": "Regles",
+ "rules_page": [
+  "Tu jugues amb blanques, l'Emkay amb negres, i comences tu. Els punts estan numerats de l'1 al 24, com a la pantalla.",
+  "Primer cadascú col·loca nou fitxes, una a una, en punts lliures: digues un punt, per exemple 7.",
+  "Després es mou una fitxa per una línia fins al següent punt lliure: digues de 7 a 8.",
+  "Tres en línia és un marro: treu una fitxa de l'altre - no una d'un marro, tret que ho siguin totes.",
+  "Amb tres fitxes es pot saltar a qualsevol punt lliure.",
+  "Menys de tres fitxes, o cap jugada, perd. Cinquanta jugades sense treure cap fitxa és empat.",
+  "En un tauler de veritat: mou les fitxes de l'Emkay com digui."
+ ]
+}

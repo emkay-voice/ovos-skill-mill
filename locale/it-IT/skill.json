@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Mulino",
+  "description": "Il gioco del mulino contro Emkay con la voce. Metti le tue nove pedine, spostale lungo le linee, fai mulini e togli le pedine di Emkay. I punti sono numerati da 1 a 24 - gioca sullo schermo, o sulla tua tavola mentre Emkay dice le sue mosse. Di' \"gioca a Mulino\".",
+  "examples": [
+    "gioca a Mulino",
+    "7",
+    "da 7 a 8",
+    "togli 15",
+    "dove sono le tue pedine",
+    "qual era la tua mossa",
+    "gioca a un Mulino facile",
+    "smetti di giocare"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}

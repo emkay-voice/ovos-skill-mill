@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Mølle",
+  "description": "Mølle mot Emkay med stemmen. Legg de ni brikkene dine, flytt dem langs strekene, lag møller og ta Emkays brikker. Punktene har numrene 1 til 24 - spill på skjermen, eller på ditt eget brett mens Emkay sier trekkene sine. Si \"spill Mølle\".",
+  "examples": [
+    "spill Mølle",
+    "7",
+    "fra 7 til 8",
+    "ta 15",
+    "hvor er brikkene dine",
+    "hva var trekket ditt",
+    "spill en lett Mølle",
+    "slutt å spille"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}

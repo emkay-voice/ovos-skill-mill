@@ -1,0 +1,158 @@
+{
+ "lang": "gl",
+ "title": "Muíño",
+ "names": [
+  "muíño",
+  "muino",
+  "o xogo do muíño",
+  "nine men's morris"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para nenos"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "help": [
+  "axuda",
+  "como se xoga",
+  "que teño que facer",
+  "regras"
+ ],
+ "where_mine": [
+  "onde están as miñas fichas",
+  "as miñas fichas",
+  "onde estou"
+ ],
+ "where_yours": [
+  "onde están as túas fichas",
+  "as túas fichas",
+  "onde estás"
+ ],
+ "repeat": [
+  "repite",
+  "dio outra vez",
+  "que fixeches",
+  "cal foi a túa xogada",
+  "a túa xogada"
+ ],
+ "status_q": [
+  "cantas fichas",
+  "marcador",
+  "como vou",
+  "estado"
+ ],
+ "quit": [
+  "deixa de xogar",
+  "sae do xogo",
+  "quero parar",
+  "pausa o xogo",
+  "para o xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "desde o principio",
+  "xogo novo"
+ ],
+ "say": {
+  "intro": "Benvido ao Muíño!",
+  "welcome_back": "Benvido de novo ao Muíño.",
+  "bye": "A partida está gardada. Di xoga ao Muíño para continuar.",
+  "list": "{items} e {last}",
+  "none": "ningunha",
+  "rules": "Ti xogas coas brancas, eu coas negras, e comezas ti. Os puntos están numerados do 1 ao 24, fila por fila, como na pantalla. Primeiro colocamos as nosas nove fichas, unha a unha. Despois movémolas polas liñas. Tres en liña é un muíño, e entón quítase unha ficha do outro. Xogas nun taboleiro de verdade? Entón move as miñas fichas como eu diga.",
+  "your_place": "Quédanche {hand} fichas por colocar. Onde pos unha?",
+  "your_move": "A túa xogada: di de onde a onde, por exemplo de 7 a 8.",
+  "your_fly": "Quédanche tres fichas, así que podes voar: di de onde a calquera punto libre.",
+  "you_can_fly": "Quédanche tres fichas - agora podes voar a calquera punto libre.",
+  "i_place": [
+   "Coloco no {to}.",
+   "Quedo co {to}."
+  ],
+  "i_move": "Movo do {frm} ao {to}.",
+  "i_take": "Muíño! Quítoche a ficha do {take}.",
+  "you_mill": "Un muíño! Que ficha miña quitas?",
+  "you_took": "Quítasme a ficha do {p}.",
+  "not_empty": "O {p} non está libre.",
+  "not_yours": "Non tes ningunha ficha no {p}.",
+  "not_mine": "Non teño ningunha ficha no {p}.",
+  "not_neighbour": "{frm} e {to} non están xuntos - móvete por unha liña ata o seguinte punto.",
+  "cannot_take_mill": "A miña ficha do {p} está nun muíño, non a podes quitar. Quita outra.",
+  "say_point": "Di un punto do 1 ao 24.",
+  "say_from_to": "Di de onde a onde, por exemplo de 7 a 8.",
+  "status": "Ti tes {you} fichas, eu teño {me}.",
+  "yours_are": "As túas fichas están en {points}.",
+  "mine_are": "As miñas fichas están en {points}.",
+  "won": [
+   "Gañaches! Ben xogado - xa non podo mover.",
+   "Gañaches! Un auténtico mestre do muíño."
+  ],
+  "lost": "Gañei! Foi unha boa partida - di xogo novo para outra.",
+  "draw": "Cincuenta xogadas sen quitar ningunha ficha - é empate.",
+  "help": "Colocar: di un punto, por exemplo 7. Mover: di de onde a onde, por exemplo de 7 a 8. Quitar: despois dun muíño, di que ficha miña quitas. Tamén podes preguntar onde están as miñas fichas, onde están as túas, ou cal foi a miña xogada."
+ },
+ "panel": {
+  "you": "Ti",
+  "emkay": "Emkay",
+  "to_place": "por colocar",
+  "your_turn": "A túa vez",
+  "take": "Quita unha ficha!",
+  "won": "Gañaches!",
+  "lost": "Emkay gañou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Muíño",
+  "description": "O xogo do muíño contra Emkay coa voz. Coloca as túas nove fichas, móveas polas liñas, fai muíños e quita as fichas de Emkay. Os puntos están numerados do 1 ao 24 - xoga na pantalla, ou no teu propio taboleiro mentres Emkay di as súas xogadas. Di \"xoga ao Muíño\".",
+  "examples": [
+   "xoga ao Muíño",
+   "7",
+   "de 7 a 8",
+   "quita a 15",
+   "onde están as túas fichas",
+   "cal foi a túa xogada",
+   "xoga a un Muíño fácil",
+   "deixa de xogar"
+  ]
+ },
+ "cp": {
+  "title": "Muíño",
+  "game": "A partida",
+  "none": "Non hai partida gardada – di xoga para comezar unha.",
+  "playing": "A partida está en curso.",
+  "play": "Xogar no dispositivo",
+  "started": "Comeza no dispositivo.",
+  "reset": "Comezar de novo",
+  "was_reset": "A partida gardada borrouse.",
+  "confirm_reset": "Borrar a partida gardada?",
+  "stop": "Parar a partida",
+  "settings": "Axustes",
+  "pictures": "Amosar imaxes",
+  "layout": "Orientación da pantalla",
+  "layout_auto": "Segundo a pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "pieces": "Fichas (ti – Emkay)",
+  "level": "Nivel"
+ },
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Ti xogas coas brancas, Emkay coas negras, e comezas ti. Os puntos están numerados do 1 ao 24, como na pantalla.",
+  "Primeiro cada un coloca nove fichas, unha a unha, en puntos libres: di un punto, por exemplo 7.",
+  "Despois móvese unha ficha por unha liña ata o seguinte punto libre: di de 7 a 8.",
+  "Tres en liña é un muíño: quita unha ficha do outro - non unha dun muíño, agás que o estean todas.",
+  "Con tres fichas pódese voar a calquera punto libre.",
+  "Menos de tres fichas, ou ningunha xogada, perde. Cincuenta xogadas sen quitar ficha é empate.",
+  "Nun taboleiro de verdade: move as fichas de Emkay como diga."
+ ]
+}

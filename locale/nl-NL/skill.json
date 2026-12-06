@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Molenspel",
+  "description": "Molenspel tegen Emkay met je stem. Zet je negen stenen, schuif ze langs de lijnen, maak molens en pak Emkays stenen. De punten zijn genummerd van 1 tot 24 - speel op het scherm, of op je eigen bord terwijl Emkay zijn zetten zegt. Zeg \"speel Molenspel\".",
+  "examples": [
+    "speel Molenspel",
+    "7",
+    "van 7 naar 8",
+    "pak 15",
+    "waar zijn jouw stenen",
+    "wat was je zet",
+    "speel een makkelijk Molenspel",
+    "stop met spelen"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}

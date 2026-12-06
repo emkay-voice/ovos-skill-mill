@@ -1,0 +1,157 @@
+{
+ "lang": "eu",
+ "title": "Errota",
+ "names": [
+  "errota",
+  "errota jokoa",
+  "errotaren jokoa",
+  "nine men's morris"
+ ],
+ "levels": {
+  "easy": [
+   "erraza",
+   "erraz",
+   "umeentzat"
+  ],
+  "hard": [
+   "zaila",
+   "zail"
+  ]
+ },
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer egin behar dut"
+ ],
+ "where_mine": [
+  "non daude nire fitxak",
+  "nire fitxak",
+  "non nago"
+ ],
+ "where_yours": [
+  "non daude zure fitxak",
+  "zure fitxak",
+  "non zaude"
+ ],
+ "repeat": [
+  "errepikatu",
+  "esan berriro",
+  "zer egin duzu",
+  "zein izan da zure mugimendua",
+  "zure mugimendua"
+ ],
+ "status_q": [
+  "zenbat fitxa",
+  "markagailua",
+  "nola noa",
+  "egoera"
+ ],
+ "quit": [
+  "utzi jokatzeari",
+  "irten jokotik",
+  "gelditu nahi dut",
+  "pausatu jokoa",
+  "gelditu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria"
+ ],
+ "say": {
+  "intro": "Ongi etorri Errotara!",
+  "welcome_back": "Ongi etorri berriro Errotara.",
+  "bye": "Jokoa gordeta dago. Esan jokatu Errota jarraitzeko.",
+  "list": "{items} eta {last}",
+  "none": "bat ere ez",
+  "rules": "Zuk zuriekin jokatzen duzu, nik beltzekin, eta zu hasten zara. Puntuak 1etik 24ra zenbakituta daude, errenkadaz errenkada, pantailan bezala. Lehenik gure bederatzi fitxak jartzen ditugu, banan-banan. Gero lerroetan zehar mugitzen ditugu. Hiru lerroan errota da, eta orduan bestearen fitxa bat kentzen da. Benetako taula batean jokatzen ari zara? Orduan mugitu nire fitxak nik esan bezala.",
+  "your_place": "{hand} fitxa dituzu jartzeko. Non jartzen duzu bat?",
+  "your_move": "Zure txanda: esan nondik nora, adibidez 7tik 8ra.",
+  "your_fly": "Hiru fitxa dituzu, beraz hega egin dezakezu: esan nondik edozein puntu hutsera.",
+  "you_can_fly": "Hiru fitxa dituzu - orain edozein puntu hutsera hega egin dezakezu.",
+  "i_place": [
+   "{to}ean jartzen dut.",
+   "{to} hartzen dut."
+  ],
+  "i_move": "{frm}tik {to}ra mugitzen naiz.",
+  "i_take": "Errota! Zure {take}eko fitxa kentzen dut.",
+  "you_mill": "Errota bat! Nire zein fitxa kentzen duzu?",
+  "you_took": "Nire {p}eko fitxa kentzen duzu.",
+  "not_empty": "{p} ez dago hutsik.",
+  "not_yours": "Ez dago zure fitxarik {p}ean.",
+  "not_mine": "Ez dago nire fitxarik {p}ean.",
+  "not_neighbour": "{frm} eta {to} ez daude elkarren ondoan - mugitu lerro batean zehar hurrengo puntura.",
+  "cannot_take_mill": "Nire {p}eko fitxa errota batean dago, ezin duzu kendu. Kendu beste bat.",
+  "say_point": "Esan puntu bat 1etik 24ra.",
+  "say_from_to": "Esan nondik nora, adibidez 7tik 8ra.",
+  "status": "Zuk {you} fitxa dituzu, nik {me}.",
+  "yours_are": "Zure fitxak hemen daude: {points}.",
+  "mine_are": "Nire fitxak hemen daude: {points}.",
+  "won": [
+   "Irabazi duzu! Ondo jokatua - ezin naiz gehiago mugitu.",
+   "Irabazi duzu! Benetako errota-maisua."
+  ],
+  "lost": "Nik irabazi dut! Joko ona izan da - esan joko berria beste baterako.",
+  "draw": "Berrogeita hamar mugimendu fitxarik kendu gabe - berdinketa da.",
+  "help": "Jarri: esan puntu bat, adibidez 7. Mugitu: esan nondik nora, adibidez 7tik 8ra. Kendu: errota baten ondoren, esan nire zein fitxa kentzen duzun. Galde dezakezu non dauden nire fitxak, non zureak, edo zein izan den nire mugimendua."
+ },
+ "panel": {
+  "you": "Zu",
+  "emkay": "Emkay",
+  "to_place": "jartzeko",
+  "your_turn": "Zure txanda",
+  "take": "Kendu fitxa bat!",
+  "won": "Irabazi duzu!",
+  "lost": "Emkayk irabazi du",
+  "draw": "Berdinketa"
+ },
+ "store": {
+  "name": "Errota",
+  "description": "Errota-jokoa Emkayren aurka ahotsez. Jarri zure bederatzi fitxak, mugitu lerroetan zehar, egin errotak eta kendu Emkayren fitxak. Puntuak 1etik 24ra zenbakituta daude - jokatu pantailan, edo zure taulan Emkayk bere mugimenduak esaten dituen bitartean. Esan \"jokatu Errota\".",
+  "examples": [
+   "jokatu Errota",
+   "7",
+   "7tik 8ra",
+   "kendu 15",
+   "non daude zure fitxak",
+   "zein izan da zure mugimendua",
+   "jokatu Errota erraza",
+   "utzi jokatzeari"
+  ]
+ },
+ "cp": {
+  "title": "Errota",
+  "game": "Jokoa",
+  "none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+  "playing": "Jokoa martxan dago.",
+  "play": "Jokatu gailuan",
+  "started": "Gailuan hasten da.",
+  "reset": "Hasi berriro",
+  "was_reset": "Gordetako jokoa ezabatu da.",
+  "confirm_reset": "Gordetako jokoa ezabatu?",
+  "stop": "Gelditu jokoa",
+  "settings": "Ezarpenak",
+  "pictures": "Erakutsi irudiak",
+  "layout": "Pantailaren norabidea",
+  "layout_auto": "Pantaila dagoen bezala",
+  "layout_portrait": "Bertikala",
+  "layout_landscape": "Horizontala",
+  "pieces": "Fitxak (zu – Emkay)",
+  "level": "Maila"
+ },
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_heading": "Arauak",
+ "rules_page": [
+  "Zuk zuriekin jokatzen duzu, Emkayk beltzekin, eta zu hasten zara. Puntuak 1etik 24ra zenbakituta daude, pantailan bezala.",
+  "Lehenik bakoitzak bederatzi fitxa jartzen ditu, banan-banan, puntu hutsetan: esan puntu bat, adibidez 7.",
+  "Gero fitxa bat lerro batean zehar hurrengo puntu hutsera mugitzen da: esan 7tik 8ra.",
+  "Hiru lerroan errota da: kendu bestearen fitxa bat - ez errota bateko bat, denak errotan ez badaude.",
+  "Hiru fitxa geratzen direnean, edozein puntu hutsera hega egin daiteke.",
+  "Hiru fitxa baino gutxiago, edo mugimendurik ez, galtzen du. Berrogeita hamar mugimendu fitxarik kendu gabe berdinketa da.",
+  "Benetako taula batean: mugitu Emkayren fitxak berak esaten duen bezala."
+ ]
+}

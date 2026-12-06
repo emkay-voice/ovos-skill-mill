@@ -1,0 +1,158 @@
+{
+ "lang": "pt",
+ "title": "Moinho",
+ "names": [
+  "moinho",
+  "jogo do moinho",
+  "trilha",
+  "nine men's morris"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para crianças"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que faço",
+  "regras"
+ ],
+ "where_mine": [
+  "onde estão as minhas peças",
+  "as minhas peças",
+  "onde estou"
+ ],
+ "where_yours": [
+  "onde estão as tuas peças",
+  "as tuas peças",
+  "onde estás"
+ ],
+ "repeat": [
+  "repete",
+  "diz outra vez",
+  "o que fizeste",
+  "qual foi a tua jogada",
+  "a tua jogada"
+ ],
+ "status_q": [
+  "quantas peças",
+  "resultado",
+  "como estou",
+  "situação"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "para o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do início",
+  "novo jogo"
+ ],
+ "say": {
+  "intro": "Bem-vindo ao Moinho!",
+  "welcome_back": "Bem-vindo de volta ao Moinho.",
+  "bye": "O jogo está guardado. Diz jogar Moinho para continuar.",
+  "list": "{items} e {last}",
+  "none": "nenhuma",
+  "rules": "Tu jogas com as brancas, eu com as pretas, e começas tu. Os pontos estão numerados de 1 a 24, fila a fila, como no ecrã. Primeiro colocamos as nossas nove peças, uma de cada vez. Depois movemo-las pelas linhas. Três em linha é um moinho, e então tira-se uma peça ao outro. Estás a jogar num tabuleiro a sério? Então move as minhas peças como eu disser.",
+  "your_place": "Tens {hand} peças para colocar. Onde colocas uma?",
+  "your_move": "A tua jogada: diz de onde para onde, por exemplo de 7 para 8.",
+  "your_fly": "Tens três peças, por isso podes voar: diz de onde para qualquer ponto vazio.",
+  "you_can_fly": "Tens três peças - agora podes voar para qualquer ponto vazio.",
+  "i_place": [
+   "Coloco no {to}.",
+   "Fico com o {to}."
+  ],
+  "i_move": "Movo do {frm} para o {to}.",
+  "i_take": "Moinho! Tiro-te a peça do {take}.",
+  "you_mill": "Um moinho! Que peça minha tiras?",
+  "you_took": "Tiras-me a peça do {p}.",
+  "not_empty": "O {p} não está vazio.",
+  "not_yours": "Não há nenhuma peça tua no {p}.",
+  "not_mine": "Não há nenhuma peça minha no {p}.",
+  "not_neighbour": "{frm} e {to} não estão lado a lado - move por uma linha até ao ponto seguinte.",
+  "cannot_take_mill": "A minha peça do {p} está num moinho, não a podes tirar. Tira outra.",
+  "say_point": "Diz um ponto de 1 a 24.",
+  "say_from_to": "Diz de onde para onde, por exemplo de 7 para 8.",
+  "status": "Tu tens {you} peças, eu tenho {me}.",
+  "yours_are": "As tuas peças estão em {points}.",
+  "mine_are": "As minhas peças estão em {points}.",
+  "won": [
+   "Ganhaste! Muito bem jogado - já não me consigo mexer.",
+   "Ganhaste! Um verdadeiro mestre do moinho."
+  ],
+  "lost": "Ganhei! Foi um bom jogo - diz novo jogo para outro.",
+  "draw": "Cinquenta jogadas sem tirar nenhuma peça - é empate.",
+  "help": "Colocar: diz um ponto, por exemplo 7. Mover: diz de onde para onde, por exemplo de 7 para 8. Tirar: depois de um moinho, diz que peça minha tiras. Também podes perguntar onde estão as minhas peças, onde estão as tuas, ou qual foi a minha jogada."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "to_place": "para colocar",
+  "your_turn": "A tua vez",
+  "take": "Tira uma peça!",
+  "won": "Ganhaste!",
+  "lost": "A Emkay ganhou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Moinho",
+  "description": "O jogo do moinho contra a Emkay com a voz. Coloca as tuas nove peças, move-as pelas linhas, faz moinhos e tira as peças da Emkay. Os pontos estão numerados de 1 a 24 - joga no ecrã, ou no teu próprio tabuleiro enquanto a Emkay diz as suas jogadas. Diz \"jogar Moinho\".",
+  "examples": [
+   "jogar Moinho",
+   "7",
+   "de 7 para 8",
+   "tira a 15",
+   "onde estão as tuas peças",
+   "qual foi a tua jogada",
+   "jogar um Moinho fácil",
+   "parar de jogar"
+  ]
+ },
+ "cp": {
+  "title": "Moinho",
+  "game": "O jogo",
+  "none": "Nenhum jogo guardado – diz jogar para começar um.",
+  "playing": "O jogo está a decorrer.",
+  "play": "Jogar no dispositivo",
+  "started": "Começa no dispositivo.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo guardado foi apagado.",
+  "confirm_reset": "Apagar o jogo guardado?",
+  "stop": "Parar o jogo",
+  "settings": "Definições",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação do ecrã",
+  "layout_auto": "Como o ecrã está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "pieces": "Peças (tu – Emkay)",
+  "level": "Nível"
+ },
+ "rules_q": [
+  "mostra as regras",
+  "quais são as regras",
+  "as regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Tu jogas com as brancas, a Emkay com as pretas, e começas tu. Os pontos estão numerados de 1 a 24, como no ecrã.",
+  "Primeiro cada um coloca nove peças, uma de cada vez, em pontos vazios: diz um ponto, por exemplo 7.",
+  "Depois move-se uma peça por uma linha até ao ponto vazio seguinte: diz de 7 para 8.",
+  "Três em linha é um moinho: tira uma peça ao outro - não uma de um moinho, a não ser que todas estejam.",
+  "Com três peças, pode-se voar para qualquer ponto vazio.",
+  "Menos de três peças, ou nenhuma jogada, perde. Cinquenta jogadas sem tirar peça é empate.",
+  "Num tabuleiro a sério: move as peças da Emkay como ela disser."
+ ]
+}

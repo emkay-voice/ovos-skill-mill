@@ -1,0 +1,22 @@
+{
+ "mill.title": "Moulin",
+ "mill.game": "La partie",
+ "mill.none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+ "mill.playing": "La partie est en cours.",
+ "mill.play": "Jouer sur l'appareil",
+ "mill.started": "Elle démarre sur l'appareil.",
+ "mill.reset": "Recommencer",
+ "mill.was_reset": "La partie sauvegardée est supprimée.",
+ "mill.confirm_reset": "Supprimer la partie sauvegardée ?",
+ "mill.stop": "Arrêter la partie",
+ "mill.settings": "Réglages",
+ "mill.pictures": "Afficher les images",
+ "mill.layout": "Orientation de l'écran",
+ "mill.layout_auto": "Comme l'écran est posé",
+ "mill.layout_portrait": "Portrait",
+ "mill.layout_landscape": "Paysage",
+ "mill.pieces": "Pions (toi – Emkay)",
+ "mill.level": "Niveau",
+ "mill.intro": "Le jeu du moulin contre Emkay, à la voix. Pose tes neuf pions, déplace-les le long des lignes, fais des moulins et prends les pions d'Emkay. Les points sont numérotés de 1 à 24 - joue à l'écran, ou sur ton propre plateau pendant qu'Emkay annonce ses coups. Dis \"joue au Moulin\".",
+ "mill.rules": "Règles • Tu joues les blancs, Emkay les noirs, et tu commences. Les points sont numérotés de 1 à 24, comme à l'écran. • D'abord, chacun pose neuf pions, un à la fois, sur des points libres : dis un point, par exemple 7. • Ensuite, on déplace un pion le long d'une ligne jusqu'au point libre suivant : dis de 7 à 8. • Trois en ligne font un moulin : prends un pion de l'autre - pas un pion d'un moulin, sauf s'ils y sont tous. • Avec trois pions, on peut sauter sur n'importe quel point libre. • Moins de trois pions, ou aucun coup possible, c'est perdu. Cinquante coups sans prise, c'est match nul. • Sur un vrai plateau : déplace les pions d'Emkay comme il le dit."
+}

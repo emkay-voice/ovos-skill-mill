@@ -1,0 +1,160 @@
+{
+ "lang": "da",
+ "title": "Mølle",
+ "names": [
+  "mølle",
+  "møllespillet",
+  "mølle spillet",
+  "nine men's morris",
+  "nine mens morris"
+ ],
+ "levels": {
+  "easy": [
+   "let",
+   "nem",
+   "en let",
+   "for børn"
+  ],
+  "hard": [
+   "svær",
+   "svært",
+   "en svær"
+  ]
+ },
+ "help": [
+  "hjælp",
+  "hvordan spiller man",
+  "hvad skal jeg gøre"
+ ],
+ "where_mine": [
+  "hvor er mine brikker",
+  "mine brikker",
+  "hvor er jeg"
+ ],
+ "where_yours": [
+  "hvor er dine brikker",
+  "dine brikker",
+  "hvor er du"
+ ],
+ "repeat": [
+  "gentag",
+  "sig det igen",
+  "hvad gjorde du",
+  "hvad var dit træk",
+  "dit træk"
+ ],
+ "status_q": [
+  "hvor mange brikker",
+  "stillingen",
+  "hvordan går det",
+  "status"
+ ],
+ "quit": [
+  "stop spillet",
+  "slut spillet",
+  "jeg vil stoppe",
+  "pause spillet",
+  "hold pause"
+ ],
+ "restart": [
+  "start forfra",
+  "forfra",
+  "nyt spil"
+ ],
+ "say": {
+  "intro": "Velkommen til Mølle!",
+  "welcome_back": "Velkommen tilbage til Mølle.",
+  "bye": "Spillet er gemt. Sig spil Mølle for at fortsætte.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "rules": "Du spiller hvid, jeg spiller sort, og du begynder. Punkterne har numrene 1 til 24, række for række, som på skærmen. Først lægger vi vores ni brikker, én ad gangen. Så flytter vi dem langs stregerne. Tre på stribe er en mølle, og så tager man en af den andens brikker. Spiller du på et rigtigt bræt? Så flyt mine brikker, som jeg siger.",
+  "your_place": "Du har {hand} brikker at lægge. Hvor lægger du en?",
+  "your_move": "Dit træk: sig hvorfra og hvortil, fx fra 7 til 8.",
+  "your_fly": "Du har tre brikker tilbage, så du må flyve: sig hvorfra og til et hvilket som helst tomt punkt.",
+  "you_can_fly": "Du har tre brikker tilbage - nu må du flyve til et hvilket som helst tomt punkt.",
+  "i_place": [
+   "Jeg lægger på {to}.",
+   "Jeg tager {to}."
+  ],
+  "i_move": "Jeg flytter fra {frm} til {to}.",
+  "i_take": "Mølle! Jeg tager din brik på {take}.",
+  "you_mill": "En mølle! Hvilken af mine brikker tager du?",
+  "you_took": "Du tager min brik på {p}.",
+  "not_empty": "{p} er ikke tomt.",
+  "not_yours": "Der står ingen brik af dine på {p}.",
+  "not_mine": "Der står ingen brik af mine på {p}.",
+  "not_neighbour": "{frm} og {to} ligger ikke ved siden af hinanden - flyt langs en streg til næste punkt.",
+  "cannot_take_mill": "Min brik på {p} står i en mølle, så den må du ikke tage. Tag en anden.",
+  "say_point": "Sig et punkt fra 1 til 24.",
+  "say_from_to": "Sig hvorfra og hvortil, fx fra 7 til 8.",
+  "status": "Du har {you} brikker, jeg har {me}.",
+  "yours_are": "Dine brikker står på {points}.",
+  "mine_are": "Mine brikker står på {points}.",
+  "won": [
+   "Du vandt! Godt spillet - jeg kan ikke flytte mere.",
+   "Du vandt! En rigtig møllemester."
+  ],
+  "lost": "Jeg vandt! Det var et godt spil - sig nyt spil for et til.",
+  "draw": "Halvtreds træk uden at nogen brik er taget - det er uafgjort.",
+  "help": "Læg: sig et punkt, fx 7. Flyt: sig hvorfra og hvortil, fx fra 7 til 8. Tag: efter en mølle siger du, hvilken af mine brikker du tager. Du kan også spørge, hvor mine brikker er, hvor dine er, eller hvad mit træk var."
+ },
+ "panel": {
+  "you": "Dig",
+  "emkay": "Emkay",
+  "to_place": "at lægge",
+  "your_turn": "Din tur",
+  "take": "Tag en brik!",
+  "won": "Du vandt!",
+  "lost": "Emkay vandt",
+  "draw": "Uafgjort"
+ },
+ "store": {
+  "name": "Mølle",
+  "description": "Mølle mod Emkay med stemmen. Læg dine ni brikker, flyt dem langs stregerne, lav møller og tag Emkays brikker. Punkterne har numrene 1 til 24 - spil på skærmen, eller på dit eget bræt, mens Emkay siger sine træk. Sig \"spil Mølle\".",
+  "examples": [
+   "spil Mølle",
+   "7",
+   "fra 7 til 8",
+   "tag 15",
+   "hvor er dine brikker",
+   "hvad var dit træk",
+   "spil en let Mølle",
+   "stop spillet"
+  ]
+ },
+ "cp": {
+  "title": "Mølle",
+  "game": "Spillet",
+  "none": "Intet gemt spil – sig spil for at starte et.",
+  "playing": "Spillet er i gang nu.",
+  "play": "Spil på enheden",
+  "started": "Det starter på enheden.",
+  "reset": "Start forfra",
+  "was_reset": "Det gemte spil er væk.",
+  "confirm_reset": "Smid det gemte spil væk?",
+  "stop": "Stop spillet",
+  "settings": "Indstillinger",
+  "pictures": "Vis billeder",
+  "layout": "Skærmens retning",
+  "layout_auto": "Som skærmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "pieces": "Brikker (dig – Emkay)",
+  "level": "Niveau"
+ },
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du spiller hvid, Emkay spiller sort, og du begynder. Punkterne har numrene 1 til 24, som på skærmen.",
+  "Først lægger I hver ni brikker, én ad gangen, på tomme punkter: sig et punkt, fx 7.",
+  "Så flytter man en brik langs en streg til næste tomme punkt: sig fra 7 til 8.",
+  "Tre på stribe er en mølle: tag en af den andens brikker - ikke en i en mølle, medmindre alle er det.",
+  "Med tre brikker tilbage må man flyve til et hvilket som helst tomt punkt.",
+  "Færre end tre brikker, eller intet træk, taber. Halvtreds træk uden at en brik tages er uafgjort.",
+  "På et rigtigt bræt: flyt Emkays brikker, som den siger."
+ ]
+}

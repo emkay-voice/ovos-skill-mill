@@ -1,0 +1,22 @@
+{
+ "mill.title": "Molenspel",
+ "mill.game": "Het spel",
+ "mill.none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+ "mill.playing": "Het spel is nu bezig.",
+ "mill.play": "Speel op het apparaat",
+ "mill.started": "Het begint op het apparaat.",
+ "mill.reset": "Opnieuw beginnen",
+ "mill.was_reset": "Het bewaarde spel is weg.",
+ "mill.confirm_reset": "Het bewaarde spel weggooien?",
+ "mill.stop": "Stop het spel",
+ "mill.settings": "Instellingen",
+ "mill.pictures": "Afbeeldingen tonen",
+ "mill.layout": "Schermstand",
+ "mill.layout_auto": "Zoals het scherm staat",
+ "mill.layout_portrait": "Staand",
+ "mill.layout_landscape": "Liggend",
+ "mill.pieces": "Stenen (jij – Emkay)",
+ "mill.level": "Niveau",
+ "mill.intro": "Molenspel tegen Emkay met je stem. Zet je negen stenen, schuif ze langs de lijnen, maak molens en pak Emkays stenen. De punten zijn genummerd van 1 tot 24 - speel op het scherm, of op je eigen bord terwijl Emkay zijn zetten zegt. Zeg \"speel Molenspel\".",
+ "mill.rules": "Regels • Jij speelt wit, Emkay speelt zwart, en jij begint. De punten zijn genummerd van 1 tot 24, zoals op het scherm. • Eerst zet ieder negen stenen, één voor één, op lege punten: zeg een punt, bijvoorbeeld 7. • Dan schuif je een steen langs een lijn naar het volgende lege punt: zeg van 7 naar 8. • Drie op een rij is een molen: pak een steen van de ander - niet een in een molen, tenzij alle stenen in een molen staan. • Met drie stenen over mag je naar elk leeg punt springen. • Minder dan drie stenen, of geen zet, is verloren. Vijftig zetten zonder dat er een steen gepakt wordt is gelijkspel. • Op een echt bord: verzet Emkays stenen zoals hij zegt."
+}

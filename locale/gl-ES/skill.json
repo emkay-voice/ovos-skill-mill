@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Muíño",
+  "description": "O xogo do muíño contra Emkay coa voz. Coloca as túas nove fichas, móveas polas liñas, fai muíños e quita as fichas de Emkay. Os puntos están numerados do 1 ao 24 - xoga na pantalla, ou no teu propio taboleiro mentres Emkay di as súas xogadas. Di \"xoga ao Muíño\".",
+  "examples": [
+    "xoga ao Muíño",
+    "7",
+    "de 7 a 8",
+    "quita a 15",
+    "onde están as túas fichas",
+    "cal foi a túa xogada",
+    "xoga a un Muíño fácil",
+    "deixa de xogar"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}

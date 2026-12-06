@@ -1,0 +1,160 @@
+{
+ "lang": "en",
+ "title": "Mill",
+ "names": [
+  "mill",
+  "nine men's morris",
+  "nine mens morris",
+  "morris",
+  "the mill game"
+ ],
+ "levels": {
+  "easy": [
+   "easy",
+   "an easy",
+   "for kids"
+  ],
+  "hard": [
+   "hard",
+   "difficult",
+   "a hard"
+  ]
+ },
+ "help": [
+  "help",
+  "how do i play",
+  "what do i do",
+  "rules"
+ ],
+ "where_mine": [
+  "where are my pieces",
+  "my pieces",
+  "where am i"
+ ],
+ "where_yours": [
+  "where are your pieces",
+  "your pieces",
+  "where are you"
+ ],
+ "repeat": [
+  "repeat",
+  "say that again",
+  "what did you do",
+  "what was your move",
+  "your move"
+ ],
+ "status_q": [
+  "how many pieces",
+  "score",
+  "how am i doing",
+  "status"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game"
+ ],
+ "say": {
+  "intro": "Welcome to Mill!",
+  "welcome_back": "Welcome back to Mill.",
+  "bye": "The game is saved. Say play Mill to go on.",
+  "list": "{items} and {last}",
+  "none": "none",
+  "rules": "You play white, I play black, and you begin. The points are numbered 1 to 24, row by row, as on the screen. First we place our nine pieces, one at a time. Then we move them along the lines. Three in a line is a mill, and then you take one of the other's pieces. Playing on a real board? Then move my pieces as I say.",
+  "your_place": "You have {hand} pieces to place. Where do you place one?",
+  "your_move": "Your move: say from where to where, like from 7 to 8.",
+  "your_fly": "You have three pieces left, so you may fly: say from where to any empty point.",
+  "you_can_fly": "You have three pieces left - now you may fly to any empty point.",
+  "i_place": [
+   "I place on {to}.",
+   "I take {to}."
+  ],
+  "i_move": "I move from {frm} to {to}.",
+  "i_take": "Mill! I take your piece on {take}.",
+  "you_mill": "A mill! Which of my pieces do you take?",
+  "you_took": "You take my piece on {p}.",
+  "not_empty": "{p} is not empty.",
+  "not_yours": "There is no piece of yours on {p}.",
+  "not_mine": "There is no piece of mine on {p}.",
+  "not_neighbour": "{frm} and {to} are not next to each other - move along a line to the next point.",
+  "cannot_take_mill": "My piece on {p} is in a mill, so you cannot take it. Take another.",
+  "say_point": "Say a point from 1 to 24.",
+  "say_from_to": "Say from where to where, like from 7 to 8.",
+  "status": "You have {you} pieces, I have {me}.",
+  "yours_are": "Your pieces are on {points}.",
+  "mine_are": "My pieces are on {points}.",
+  "won": [
+   "You won! Well played - I am out of moves.",
+   "You won! A real mill master."
+  ],
+  "lost": "I won! That was a good game - say new game for another.",
+  "draw": "Fifty moves without a piece taken - it is a draw.",
+  "help": "Place: say a point, like 7. Move: say from where to where, like from 7 to 8. Take: after a mill, say which of my pieces you take. You can also ask where my pieces are, where yours are, or what my move was."
+ },
+ "panel": {
+  "you": "You",
+  "emkay": "Emkay",
+  "to_place": "to place",
+  "your_turn": "Your turn",
+  "take": "Take a piece!",
+  "won": "You won!",
+  "lost": "Emkay won",
+  "draw": "Draw"
+ },
+ "store": {
+  "name": "Mill",
+  "description": "Mill (Nine Men's Morris) against Emkay by voice. Place your nine pieces, move them along the lines, make mills and take Emkay's pieces. The points are numbered 1 to 24 - play on the screen, or on your own board with Emkay telling its moves. Say \"play Mill\".",
+  "examples": [
+   "play Mill",
+   "7",
+   "from 7 to 8",
+   "take 15",
+   "where are your pieces",
+   "what was your move",
+   "play an easy Mill",
+   "stop playing"
+  ]
+ },
+ "cp": {
+  "title": "Mill",
+  "game": "The game",
+  "none": "No saved game – say play to start one.",
+  "playing": "The game is on now.",
+  "play": "Play on the device",
+  "started": "It starts on the device.",
+  "reset": "Start over",
+  "was_reset": "The saved game is gone.",
+  "confirm_reset": "Throw the saved game away?",
+  "stop": "Stop the game",
+  "settings": "Settings",
+  "pictures": "Show pictures",
+  "layout": "Screen layout",
+  "layout_auto": "As the screen stands",
+  "layout_portrait": "Standing (portrait)",
+  "layout_landscape": "Lying (landscape)",
+  "pieces": "Pieces (you – Emkay)",
+  "level": "Level"
+ },
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules"
+ ],
+ "rules_heading": "Rules",
+ "rules_page": [
+  "You play white, Emkay plays black, and you begin. The points are numbered 1 to 24, as on the screen.",
+  "First you each place nine pieces, one at a time, on empty points: say a point, like 7.",
+  "Then you move a piece along a line to the next empty point: say from 7 to 8.",
+  "Three in a line is a mill: take one of the other's pieces - not one in a mill, unless all are.",
+  "With three pieces left you may fly to any empty point.",
+  "Fewer than three pieces, or no move, loses. Fifty moves without a piece taken is a draw.",
+  "On a real board: move Emkay's pieces as it says."
+ ]
+}

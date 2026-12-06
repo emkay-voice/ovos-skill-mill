@@ -1,0 +1,22 @@
+{
+ "mill.title": "Mill",
+ "mill.game": "The game",
+ "mill.none": "No saved game – say play to start one.",
+ "mill.playing": "The game is on now.",
+ "mill.play": "Play on the device",
+ "mill.started": "It starts on the device.",
+ "mill.reset": "Start over",
+ "mill.was_reset": "The saved game is gone.",
+ "mill.confirm_reset": "Throw the saved game away?",
+ "mill.stop": "Stop the game",
+ "mill.settings": "Settings",
+ "mill.pictures": "Show pictures",
+ "mill.layout": "Screen layout",
+ "mill.layout_auto": "As the screen stands",
+ "mill.layout_portrait": "Standing (portrait)",
+ "mill.layout_landscape": "Lying (landscape)",
+ "mill.pieces": "Pieces (you – Emkay)",
+ "mill.level": "Level",
+ "mill.intro": "Mill (Nine Men's Morris) against Emkay by voice. Place your nine pieces, move them along the lines, make mills and take Emkay's pieces. The points are numbered 1 to 24 - play on the screen, or on your own board with Emkay telling its moves. Say \"play Mill\".",
+ "mill.rules": "Rules • You play white, Emkay plays black, and you begin. The points are numbered 1 to 24, as on the screen. • First you each place nine pieces, one at a time, on empty points: say a point, like 7. • Then you move a piece along a line to the next empty point: say from 7 to 8. • Three in a line is a mill: take one of the other's pieces - not one in a mill, unless all are. • With three pieces left you may fly to any empty point. • Fewer than three pieces, or no move, loses. Fifty moves without a piece taken is a draw. • On a real board: move Emkay's pieces as it says."
+}

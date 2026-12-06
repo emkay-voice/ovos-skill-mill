@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Errota",
+  "description": "Errota-jokoa Emkayren aurka ahotsez. Jarri zure bederatzi fitxak, mugitu lerroetan zehar, egin errotak eta kendu Emkayren fitxak. Puntuak 1etik 24ra zenbakituta daude - jokatu pantailan, edo zure taulan Emkayk bere mugimenduak esaten dituen bitartean. Esan \"jokatu Errota\".",
+  "examples": [
+    "jokatu Errota",
+    "7",
+    "7tik 8ra",
+    "kendu 15",
+    "non daude zure fitxak",
+    "zein izan da zure mugimendua",
+    "jokatu Errota erraza",
+    "utzi jokatzeari"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}

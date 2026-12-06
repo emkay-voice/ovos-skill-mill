@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Moinho",
+  "description": "O jogo do moinho contra a Emkay com a voz. Coloca as tuas nove peças, move-as pelas linhas, faz moinhos e tira as peças da Emkay. Os pontos estão numerados de 1 a 24 - joga no ecrã, ou no teu próprio tabuleiro enquanto a Emkay diz as suas jogadas. Diz \"jogar Moinho\".",
+  "examples": [
+    "jogar Moinho",
+    "7",
+    "de 7 para 8",
+    "tira a 15",
+    "onde estão as tuas peças",
+    "qual foi a tua jogada",
+    "jogar um Moinho fácil",
+    "parar de jogar"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}

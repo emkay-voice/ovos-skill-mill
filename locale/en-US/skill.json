@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Mill",
+  "description": "Mill (Nine Men's Morris) against Emkay by voice. Place your nine pieces, move them along the lines, make mills and take Emkay's pieces. The points are numbered 1 to 24 - play on the screen, or on your own board with Emkay telling its moves. Say \"play Mill\".",
+  "examples": [
+    "play Mill",
+    "7",
+    "from 7 to 8",
+    "take 15",
+    "where are your pieces",
+    "what was your move",
+    "play an easy Mill",
+    "stop playing"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}

@@ -1,0 +1,158 @@
+{
+ "lang": "nl",
+ "title": "Molenspel",
+ "names": [
+  "molenspel",
+  "molen",
+  "het molenspel",
+  "nine men's morris"
+ ],
+ "levels": {
+  "easy": [
+   "makkelijk",
+   "makkelijke",
+   "voor kinderen"
+  ],
+  "hard": [
+   "moeilijk",
+   "moeilijke"
+  ]
+ },
+ "help": [
+  "help",
+  "hoe speel je",
+  "wat moet ik doen",
+  "regels"
+ ],
+ "where_mine": [
+  "waar zijn mijn stenen",
+  "mijn stenen",
+  "waar ben ik"
+ ],
+ "where_yours": [
+  "waar zijn jouw stenen",
+  "jouw stenen",
+  "waar ben jij"
+ ],
+ "repeat": [
+  "herhaal",
+  "zeg dat nog eens",
+  "wat deed je",
+  "wat was je zet",
+  "jouw zet"
+ ],
+ "status_q": [
+  "hoeveel stenen",
+  "stand",
+  "hoe sta ik ervoor",
+  "status"
+ ],
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "spel stoppen"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "van voren af aan",
+  "nieuw spel"
+ ],
+ "say": {
+  "intro": "Welkom bij Molenspel!",
+  "welcome_back": "Welkom terug bij Molenspel.",
+  "bye": "Het spel is bewaard. Zeg speel Molenspel om verder te gaan.",
+  "list": "{items} en {last}",
+  "none": "geen",
+  "rules": "Jij speelt wit, ik speel zwart, en jij begint. De punten zijn genummerd van 1 tot 24, rij voor rij, zoals op het scherm. Eerst zetten we onze negen stenen, één voor één. Dan schuiven we ze langs de lijnen. Drie op een rij is een molen, en dan pak je een steen van de ander. Speel je op een echt bord? Verzet dan mijn stenen zoals ik zeg.",
+  "your_place": "Je hebt nog {hand} stenen te zetten. Waar zet je er een?",
+  "your_move": "Jouw zet: zeg van waar naar waar, bijvoorbeeld van 7 naar 8.",
+  "your_fly": "Je hebt nog drie stenen, dus je mag springen: zeg van waar naar een willekeurig leeg punt.",
+  "you_can_fly": "Je hebt nog drie stenen - nu mag je naar elk leeg punt springen.",
+  "i_place": [
+   "Ik zet op {to}.",
+   "Ik neem {to}."
+  ],
+  "i_move": "Ik schuif van {frm} naar {to}.",
+  "i_take": "Molen! Ik pak jouw steen op {take}.",
+  "you_mill": "Een molen! Welke steen van mij pak je?",
+  "you_took": "Je pakt mijn steen op {p}.",
+  "not_empty": "{p} is niet leeg.",
+  "not_yours": "Er staat geen steen van jou op {p}.",
+  "not_mine": "Er staat geen steen van mij op {p}.",
+  "not_neighbour": "{frm} en {to} liggen niet naast elkaar - schuif langs een lijn naar het volgende punt.",
+  "cannot_take_mill": "Mijn steen op {p} staat in een molen, die mag je niet pakken. Pak een andere.",
+  "say_point": "Zeg een punt van 1 tot 24.",
+  "say_from_to": "Zeg van waar naar waar, bijvoorbeeld van 7 naar 8.",
+  "status": "Jij hebt {you} stenen, ik heb er {me}.",
+  "yours_are": "Jouw stenen staan op {points}.",
+  "mine_are": "Mijn stenen staan op {points}.",
+  "won": [
+   "Je hebt gewonnen! Goed gespeeld - ik kan niet meer zetten.",
+   "Je hebt gewonnen! Een echte molenmeester."
+  ],
+  "lost": "Ik heb gewonnen! Dat was een goed spel - zeg nieuw spel voor nog een.",
+  "draw": "Vijftig zetten zonder dat er een steen gepakt is - het is gelijkspel.",
+  "help": "Zetten: zeg een punt, bijvoorbeeld 7. Schuiven: zeg van waar naar waar, bijvoorbeeld van 7 naar 8. Pakken: na een molen zeg je welke steen van mij je pakt. Je kunt ook vragen waar mijn stenen staan, waar de jouwe staan, of wat mijn zet was."
+ },
+ "panel": {
+  "you": "Jij",
+  "emkay": "Emkay",
+  "to_place": "te zetten",
+  "your_turn": "Jouw beurt",
+  "take": "Pak een steen!",
+  "won": "Jij wint!",
+  "lost": "Emkay wint",
+  "draw": "Gelijkspel"
+ },
+ "store": {
+  "name": "Molenspel",
+  "description": "Molenspel tegen Emkay met je stem. Zet je negen stenen, schuif ze langs de lijnen, maak molens en pak Emkays stenen. De punten zijn genummerd van 1 tot 24 - speel op het scherm, of op je eigen bord terwijl Emkay zijn zetten zegt. Zeg \"speel Molenspel\".",
+  "examples": [
+   "speel Molenspel",
+   "7",
+   "van 7 naar 8",
+   "pak 15",
+   "waar zijn jouw stenen",
+   "wat was je zet",
+   "speel een makkelijk Molenspel",
+   "stop met spelen"
+  ]
+ },
+ "cp": {
+  "title": "Molenspel",
+  "game": "Het spel",
+  "none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+  "playing": "Het spel is nu bezig.",
+  "play": "Speel op het apparaat",
+  "started": "Het begint op het apparaat.",
+  "reset": "Opnieuw beginnen",
+  "was_reset": "Het bewaarde spel is weg.",
+  "confirm_reset": "Het bewaarde spel weggooien?",
+  "stop": "Stop het spel",
+  "settings": "Instellingen",
+  "pictures": "Afbeeldingen tonen",
+  "layout": "Schermstand",
+  "layout_auto": "Zoals het scherm staat",
+  "layout_portrait": "Staand",
+  "layout_landscape": "Liggend",
+  "pieces": "Stenen (jij – Emkay)",
+  "level": "Niveau"
+ },
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels"
+ ],
+ "rules_heading": "Regels",
+ "rules_page": [
+  "Jij speelt wit, Emkay speelt zwart, en jij begint. De punten zijn genummerd van 1 tot 24, zoals op het scherm.",
+  "Eerst zet ieder negen stenen, één voor één, op lege punten: zeg een punt, bijvoorbeeld 7.",
+  "Dan schuif je een steen langs een lijn naar het volgende lege punt: zeg van 7 naar 8.",
+  "Drie op een rij is een molen: pak een steen van de ander - niet een in een molen, tenzij alle stenen in een molen staan.",
+  "Met drie stenen over mag je naar elk leeg punt springen.",
+  "Minder dan drie stenen, of geen zet, is verloren. Vijftig zetten zonder dat er een steen gepakt wordt is gelijkspel.",
+  "Op een echt bord: verzet Emkays stenen zoals hij zegt."
+ ]
+}

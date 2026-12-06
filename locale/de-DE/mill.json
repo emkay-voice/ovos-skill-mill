@@ -1,0 +1,158 @@
+{
+ "lang": "de",
+ "title": "Mühle",
+ "names": [
+  "mühle",
+  "mühlespiel",
+  "das mühlespiel",
+  "nine men's morris"
+ ],
+ "levels": {
+  "easy": [
+   "leicht",
+   "einfach",
+   "für kinder"
+  ],
+  "hard": [
+   "schwer",
+   "schwierig"
+  ]
+ },
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was muss ich tun",
+  "regeln"
+ ],
+ "where_mine": [
+  "wo sind meine steine",
+  "meine steine",
+  "wo bin ich"
+ ],
+ "where_yours": [
+  "wo sind deine steine",
+  "deine steine",
+  "wo bist du"
+ ],
+ "repeat": [
+  "wiederhole",
+  "sag das nochmal",
+  "was hast du gemacht",
+  "was war dein zug",
+  "dein zug"
+ ],
+ "status_q": [
+  "wie viele steine",
+  "spielstand",
+  "wie stehe ich",
+  "status"
+ ],
+ "quit": [
+  "hör auf zu spielen",
+  "spiel beenden",
+  "ich will aufhören",
+  "spiel pausieren",
+  "stopp das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neu anfangen",
+  "neues spiel"
+ ],
+ "say": {
+  "intro": "Willkommen bei Mühle!",
+  "welcome_back": "Willkommen zurück bei Mühle.",
+  "bye": "Das Spiel ist gespeichert. Sag spiele Mühle, um weiterzumachen.",
+  "list": "{items} und {last}",
+  "none": "keine",
+  "rules": "Du spielst Weiß, ich spiele Schwarz, und du fängst an. Die Punkte sind von 1 bis 24 nummeriert, Reihe für Reihe, wie auf dem Bildschirm. Zuerst setzen wir unsere neun Steine, einen nach dem anderen. Dann ziehen wir sie entlang der Linien. Drei in einer Reihe sind eine Mühle, und dann nimmt man einen Stein des anderen. Spielst du auf einem echten Brett? Dann zieh meine Steine, wie ich es sage.",
+  "your_place": "Du hast noch {hand} Steine zu setzen. Wohin setzt du einen?",
+  "your_move": "Dein Zug: sag von wo nach wo, zum Beispiel von 7 nach 8.",
+  "your_fly": "Du hast noch drei Steine, also darfst du springen: sag von wo zu einem beliebigen freien Punkt.",
+  "you_can_fly": "Du hast noch drei Steine - jetzt darfst du auf jeden freien Punkt springen.",
+  "i_place": [
+   "Ich setze auf {to}.",
+   "Ich nehme {to}."
+  ],
+  "i_move": "Ich ziehe von {frm} nach {to}.",
+  "i_take": "Mühle! Ich nehme deinen Stein auf {take}.",
+  "you_mill": "Eine Mühle! Welchen meiner Steine nimmst du?",
+  "you_took": "Du nimmst meinen Stein auf {p}.",
+  "not_empty": "{p} ist nicht frei.",
+  "not_yours": "Auf {p} steht kein Stein von dir.",
+  "not_mine": "Auf {p} steht kein Stein von mir.",
+  "not_neighbour": "{frm} und {to} liegen nicht nebeneinander - zieh entlang einer Linie zum nächsten Punkt.",
+  "cannot_take_mill": "Mein Stein auf {p} steht in einer Mühle, den darfst du nicht nehmen. Nimm einen anderen.",
+  "say_point": "Sag einen Punkt von 1 bis 24.",
+  "say_from_to": "Sag von wo nach wo, zum Beispiel von 7 nach 8.",
+  "status": "Du hast {you} Steine, ich habe {me}.",
+  "yours_are": "Deine Steine stehen auf {points}.",
+  "mine_are": "Meine Steine stehen auf {points}.",
+  "won": [
+   "Du hast gewonnen! Gut gespielt - ich kann nicht mehr ziehen.",
+   "Du hast gewonnen! Ein echter Mühlemeister."
+  ],
+  "lost": "Ich habe gewonnen! Das war ein gutes Spiel - sag neues Spiel für noch eins.",
+  "draw": "Fünfzig Züge, ohne dass ein Stein genommen wurde - unentschieden.",
+  "help": "Setzen: sag einen Punkt, zum Beispiel 7. Ziehen: sag von wo nach wo, zum Beispiel von 7 nach 8. Nehmen: nach einer Mühle sagst du, welchen meiner Steine du nimmst. Du kannst auch fragen, wo meine Steine sind, wo deine sind, oder was mein Zug war."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "to_place": "zu setzen",
+  "your_turn": "Du bist dran",
+  "take": "Nimm einen Stein!",
+  "won": "Du hast gewonnen!",
+  "lost": "Emkay hat gewonnen",
+  "draw": "Unentschieden"
+ },
+ "store": {
+  "name": "Mühle",
+  "description": "Mühle gegen Emkay per Stimme. Setze deine neun Steine, ziehe sie entlang der Linien, baue Mühlen und nimm Emkays Steine. Die Punkte sind von 1 bis 24 nummeriert - spiel auf dem Bildschirm oder auf deinem eigenen Brett, während Emkay seine Züge ansagt. Sag \"spiele Mühle\".",
+  "examples": [
+   "spiele Mühle",
+   "7",
+   "von 7 nach 8",
+   "nimm 15",
+   "wo sind deine Steine",
+   "was war dein Zug",
+   "spiele eine leichte Mühle",
+   "hör auf zu spielen"
+  ]
+ },
+ "cp": {
+  "title": "Mühle",
+  "game": "Das Spiel",
+  "none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+  "playing": "Das Spiel läuft gerade.",
+  "play": "Auf dem Gerät spielen",
+  "started": "Es startet auf dem Gerät.",
+  "reset": "Neu anfangen",
+  "was_reset": "Das gespeicherte Spiel ist weg.",
+  "confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+  "stop": "Spiel beenden",
+  "settings": "Einstellungen",
+  "pictures": "Bilder zeigen",
+  "layout": "Bildschirmausrichtung",
+  "layout_auto": "Wie der Bildschirm steht",
+  "layout_portrait": "Hochformat",
+  "layout_landscape": "Querformat",
+  "pieces": "Steine (du – Emkay)",
+  "level": "Stufe"
+ },
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln"
+ ],
+ "rules_heading": "Regeln",
+ "rules_page": [
+  "Du spielst Weiß, Emkay spielt Schwarz, und du fängst an. Die Punkte sind von 1 bis 24 nummeriert, wie auf dem Bildschirm.",
+  "Zuerst setzt jeder neun Steine, einen nach dem anderen, auf freie Punkte: sag einen Punkt, zum Beispiel 7.",
+  "Dann zieht man einen Stein entlang einer Linie zum nächsten freien Punkt: sag von 7 nach 8.",
+  "Drei in einer Reihe sind eine Mühle: nimm einen Stein des anderen - keinen aus einer Mühle, außer alle stehen in Mühlen.",
+  "Mit drei Steinen darf man auf jeden freien Punkt springen.",
+  "Weniger als drei Steine oder kein Zug verliert. Fünfzig Züge ohne geschlagenen Stein sind unentschieden.",
+  "Auf einem echten Brett: zieh Emkays Steine, wie es sagt."
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "mill.title": "Moinho",
+ "mill.game": "O jogo",
+ "mill.none": "Nenhum jogo guardado – diz jogar para começar um.",
+ "mill.playing": "O jogo está a decorrer.",
+ "mill.play": "Jogar no dispositivo",
+ "mill.started": "Começa no dispositivo.",
+ "mill.reset": "Começar de novo",
+ "mill.was_reset": "O jogo guardado foi apagado.",
+ "mill.confirm_reset": "Apagar o jogo guardado?",
+ "mill.stop": "Parar o jogo",
+ "mill.settings": "Definições",
+ "mill.pictures": "Mostrar imagens",
+ "mill.layout": "Orientação do ecrã",
+ "mill.layout_auto": "Como o ecrã está",
+ "mill.layout_portrait": "Retrato",
+ "mill.layout_landscape": "Paisagem",
+ "mill.pieces": "Peças (tu – Emkay)",
+ "mill.level": "Nível",
+ "mill.intro": "O jogo do moinho contra a Emkay com a voz. Coloca as tuas nove peças, move-as pelas linhas, faz moinhos e tira as peças da Emkay. Os pontos estão numerados de 1 a 24 - joga no ecrã, ou no teu próprio tabuleiro enquanto a Emkay diz as suas jogadas. Diz \"jogar Moinho\".",
+ "mill.rules": "Regras • Tu jogas com as brancas, a Emkay com as pretas, e começas tu. Os pontos estão numerados de 1 a 24, como no ecrã. • Primeiro cada um coloca nove peças, uma de cada vez, em pontos vazios: diz um ponto, por exemplo 7. • Depois move-se uma peça por uma linha até ao ponto vazio seguinte: diz de 7 para 8. • Três em linha é um moinho: tira uma peça ao outro - não uma de um moinho, a não ser que todas estejam. • Com três peças, pode-se voar para qualquer ponto vazio. • Menos de três peças, ou nenhuma jogada, perde. Cinquenta jogadas sem tirar peça é empate. • Num tabuleiro a sério: move as peças da Emkay como ela disser."
+}

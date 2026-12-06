@@ -1,0 +1,22 @@
+{
+ "mill.title": "Muíño",
+ "mill.game": "A partida",
+ "mill.none": "Non hai partida gardada – di xoga para comezar unha.",
+ "mill.playing": "A partida está en curso.",
+ "mill.play": "Xogar no dispositivo",
+ "mill.started": "Comeza no dispositivo.",
+ "mill.reset": "Comezar de novo",
+ "mill.was_reset": "A partida gardada borrouse.",
+ "mill.confirm_reset": "Borrar a partida gardada?",
+ "mill.stop": "Parar a partida",
+ "mill.settings": "Axustes",
+ "mill.pictures": "Amosar imaxes",
+ "mill.layout": "Orientación da pantalla",
+ "mill.layout_auto": "Segundo a pantalla",
+ "mill.layout_portrait": "Vertical",
+ "mill.layout_landscape": "Horizontal",
+ "mill.pieces": "Fichas (ti – Emkay)",
+ "mill.level": "Nivel",
+ "mill.intro": "O xogo do muíño contra Emkay coa voz. Coloca as túas nove fichas, móveas polas liñas, fai muíños e quita as fichas de Emkay. Os puntos están numerados do 1 ao 24 - xoga na pantalla, ou no teu propio taboleiro mentres Emkay di as súas xogadas. Di \"xoga ao Muíño\".",
+ "mill.rules": "Regras • Ti xogas coas brancas, Emkay coas negras, e comezas ti. Os puntos están numerados do 1 ao 24, como na pantalla. • Primeiro cada un coloca nove fichas, unha a unha, en puntos libres: di un punto, por exemplo 7. • Despois móvese unha ficha por unha liña ata o seguinte punto libre: di de 7 a 8. • Tres en liña é un muíño: quita unha ficha do outro - non unha dun muíño, agás que o estean todas. • Con tres fichas pódese voar a calquera punto libre. • Menos de tres fichas, ou ningunha xogada, perde. Cincuenta xogadas sen quitar ficha é empate. • Nun taboleiro de verdade: move as fichas de Emkay como diga."
+}

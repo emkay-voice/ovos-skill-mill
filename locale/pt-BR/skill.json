@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Trilha",
+  "description": "Trilha contra a Emkay com a voz. Coloque suas nove peças, mova-as pelas linhas, faça trilhas e tire as peças da Emkay. Os pontos são numerados de 1 a 24 - jogue na tela, ou no seu próprio tabuleiro enquanto a Emkay diz suas jogadas. Diga \"jogar Trilha\".",
+  "examples": [
+    "jogar Trilha",
+    "7",
+    "de 7 para 8",
+    "tire a 15",
+    "onde estão suas peças",
+    "qual foi sua jogada",
+    "jogar uma Trilha fácil",
+    "parar de jogar"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}

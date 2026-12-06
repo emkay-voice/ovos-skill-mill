@@ -1,0 +1,22 @@
+{
+ "mill.title": "Mulino",
+ "mill.game": "La partita",
+ "mill.none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+ "mill.playing": "La partita è in corso.",
+ "mill.play": "Gioca sul dispositivo",
+ "mill.started": "Parte sul dispositivo.",
+ "mill.reset": "Ricomincia",
+ "mill.was_reset": "La partita salvata è stata eliminata.",
+ "mill.confirm_reset": "Eliminare la partita salvata?",
+ "mill.stop": "Ferma la partita",
+ "mill.settings": "Impostazioni",
+ "mill.pictures": "Mostra immagini",
+ "mill.layout": "Orientamento dello schermo",
+ "mill.layout_auto": "Come sta lo schermo",
+ "mill.layout_portrait": "Verticale",
+ "mill.layout_landscape": "Orizzontale",
+ "mill.pieces": "Pedine (tu – Emkay)",
+ "mill.level": "Livello",
+ "mill.intro": "Il gioco del mulino contro Emkay con la voce. Metti le tue nove pedine, spostale lungo le linee, fai mulini e togli le pedine di Emkay. I punti sono numerati da 1 a 24 - gioca sullo schermo, o sulla tua tavola mentre Emkay dice le sue mosse. Di' \"gioca a Mulino\".",
+ "mill.rules": "Regole • Tu giochi il bianco, Emkay il nero, e cominci tu. I punti sono numerati da 1 a 24, come sullo schermo. • Prima ognuno mette nove pedine, una alla volta, su punti liberi: di' un punto, per esempio 7. • Poi si sposta una pedina lungo una linea al punto libero successivo: di' da 7 a 8. • Tre in fila fanno un mulino: togli una pedina all'altro - non una di un mulino, a meno che lo siano tutte. • Con tre pedine si può volare su qualsiasi punto libero. • Meno di tre pedine, o nessuna mossa, perde. Cinquanta mosse senza togliere pedine è patta. • Su una tavola vera: sposta le pedine di Emkay come dice."
+}

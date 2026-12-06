@@ -1,0 +1,158 @@
+{
+ "lang": "nb",
+ "title": "Mølle",
+ "names": [
+  "mølle",
+  "møllespill",
+  "møllespillet",
+  "nine men's morris"
+ ],
+ "levels": {
+  "easy": [
+   "lett",
+   "enkel",
+   "for barn"
+  ],
+  "hard": [
+   "vanskelig",
+   "vrien"
+  ]
+ },
+ "help": [
+  "hjelp",
+  "hvordan spiller man",
+  "hva skal jeg gjøre",
+  "regler"
+ ],
+ "where_mine": [
+  "hvor er brikkene mine",
+  "brikkene mine",
+  "hvor er jeg"
+ ],
+ "where_yours": [
+  "hvor er brikkene dine",
+  "brikkene dine",
+  "hvor er du"
+ ],
+ "repeat": [
+  "gjenta",
+  "si det igjen",
+  "hva gjorde du",
+  "hva var trekket ditt",
+  "trekket ditt"
+ ],
+ "status_q": [
+  "hvor mange brikker",
+  "stillingen",
+  "hvordan går det",
+  "status"
+ ],
+ "quit": [
+  "slutt å spille",
+  "avslutt spillet",
+  "jeg vil slutte",
+  "pause spillet",
+  "stopp spillet"
+ ],
+ "restart": [
+  "begynn på nytt",
+  "fra begynnelsen",
+  "nytt spill"
+ ],
+ "say": {
+  "intro": "Velkommen til Mølle!",
+  "welcome_back": "Velkommen tilbake til Mølle.",
+  "bye": "Spillet er lagret. Si spill Mølle for å fortsette.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "rules": "Du spiller hvit, jeg spiller svart, og du begynner. Punktene har numrene 1 til 24, rad for rad, som på skjermen. Først legger vi de ni brikkene våre, én om gangen. Så flytter vi dem langs strekene. Tre på rad er en mølle, og da tar man en av den andres brikker. Spiller du på et ekte brett? Flytt da brikkene mine slik jeg sier.",
+  "your_place": "Du har {hand} brikker igjen å legge. Hvor legger du en?",
+  "your_move": "Ditt trekk: si hvorfra og hvortil, for eksempel fra 7 til 8.",
+  "your_fly": "Du har tre brikker igjen, så du kan fly: si hvorfra og til et hvilket som helst tomt punkt.",
+  "you_can_fly": "Du har tre brikker igjen - nå kan du fly til et hvilket som helst tomt punkt.",
+  "i_place": [
+   "Jeg legger på {to}.",
+   "Jeg tar {to}."
+  ],
+  "i_move": "Jeg flytter fra {frm} til {to}.",
+  "i_take": "Mølle! Jeg tar brikken din på {take}.",
+  "you_mill": "En mølle! Hvilken av brikkene mine tar du?",
+  "you_took": "Du tar brikken min på {p}.",
+  "not_empty": "{p} er ikke tomt.",
+  "not_yours": "Du har ingen brikke på {p}.",
+  "not_mine": "Jeg har ingen brikke på {p}.",
+  "not_neighbour": "{frm} og {to} ligger ikke ved siden av hverandre - flytt langs en strek til neste punkt.",
+  "cannot_take_mill": "Brikken min på {p} står i en mølle, den kan du ikke ta. Ta en annen.",
+  "say_point": "Si et punkt fra 1 til 24.",
+  "say_from_to": "Si hvorfra og hvortil, for eksempel fra 7 til 8.",
+  "status": "Du har {you} brikker, jeg har {me}.",
+  "yours_are": "Brikkene dine står på {points}.",
+  "mine_are": "Brikkene mine står på {points}.",
+  "won": [
+   "Du vant! Godt spilt - jeg kan ikke flytte mer.",
+   "Du vant! En ekte møllemester."
+  ],
+  "lost": "Jeg vant! Det var et godt parti - si nytt spill for et til.",
+  "draw": "Femti trekk uten at en brikke er tatt - det er uavgjort.",
+  "help": "Legg: si et punkt, for eksempel 7. Flytt: si hvorfra og hvortil, for eksempel fra 7 til 8. Ta: etter en mølle sier du hvilken av brikkene mine du tar. Du kan også spørre hvor brikkene mine er, hvor dine er, eller hva trekket mitt var."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "to_place": "å legge",
+  "your_turn": "Din tur",
+  "take": "Ta en brikke!",
+  "won": "Du vant!",
+  "lost": "Emkay vant",
+  "draw": "Uavgjort"
+ },
+ "store": {
+  "name": "Mølle",
+  "description": "Mølle mot Emkay med stemmen. Legg de ni brikkene dine, flytt dem langs strekene, lag møller og ta Emkays brikker. Punktene har numrene 1 til 24 - spill på skjermen, eller på ditt eget brett mens Emkay sier trekkene sine. Si \"spill Mølle\".",
+  "examples": [
+   "spill Mølle",
+   "7",
+   "fra 7 til 8",
+   "ta 15",
+   "hvor er brikkene dine",
+   "hva var trekket ditt",
+   "spill en lett Mølle",
+   "slutt å spille"
+  ]
+ },
+ "cp": {
+  "title": "Mølle",
+  "game": "Spillet",
+  "none": "Ingen lagret spill – si spill for å starte et.",
+  "playing": "Spillet er i gang nå.",
+  "play": "Spill på enheten",
+  "started": "Det starter på enheten.",
+  "reset": "Begynn på nytt",
+  "was_reset": "Det lagrede spillet er borte.",
+  "confirm_reset": "Kaste det lagrede spillet?",
+  "stop": "Stopp spillet",
+  "settings": "Innstillinger",
+  "pictures": "Vis bilder",
+  "layout": "Skjermretning",
+  "layout_auto": "Slik skjermen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "pieces": "Brikker (du – Emkay)",
+  "level": "Nivå"
+ },
+ "rules_q": [
+  "vis reglene",
+  "hva er reglene",
+  "reglene"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du spiller hvit, Emkay spiller svart, og du begynner. Punktene har numrene 1 til 24, som på skjermen.",
+  "Først legger hver ni brikker, én om gangen, på tomme punkter: si et punkt, for eksempel 7.",
+  "Så flytter man en brikke langs en strek til neste tomme punkt: si fra 7 til 8.",
+  "Tre på rad er en mølle: ta en av den andres brikker - ikke en i en mølle, med mindre alle er det.",
+  "Med tre brikker igjen kan man fly til et hvilket som helst tomt punkt.",
+  "Færre enn tre brikker, eller ingen trekk, taper. Femti trekk uten at en brikke tas er uavgjort.",
+  "På et ekte brett: flytt Emkays brikker slik den sier."
+ ]
+}

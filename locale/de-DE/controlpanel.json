@@ -1,0 +1,22 @@
+{
+ "mill.title": "Mühle",
+ "mill.game": "Das Spiel",
+ "mill.none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+ "mill.playing": "Das Spiel läuft gerade.",
+ "mill.play": "Auf dem Gerät spielen",
+ "mill.started": "Es startet auf dem Gerät.",
+ "mill.reset": "Neu anfangen",
+ "mill.was_reset": "Das gespeicherte Spiel ist weg.",
+ "mill.confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+ "mill.stop": "Spiel beenden",
+ "mill.settings": "Einstellungen",
+ "mill.pictures": "Bilder zeigen",
+ "mill.layout": "Bildschirmausrichtung",
+ "mill.layout_auto": "Wie der Bildschirm steht",
+ "mill.layout_portrait": "Hochformat",
+ "mill.layout_landscape": "Querformat",
+ "mill.pieces": "Steine (du – Emkay)",
+ "mill.level": "Stufe",
+ "mill.intro": "Mühle gegen Emkay per Stimme. Setze deine neun Steine, ziehe sie entlang der Linien, baue Mühlen und nimm Emkays Steine. Die Punkte sind von 1 bis 24 nummeriert - spiel auf dem Bildschirm oder auf deinem eigenen Brett, während Emkay seine Züge ansagt. Sag \"spiele Mühle\".",
+ "mill.rules": "Regeln • Du spielst Weiß, Emkay spielt Schwarz, und du fängst an. Die Punkte sind von 1 bis 24 nummeriert, wie auf dem Bildschirm. • Zuerst setzt jeder neun Steine, einen nach dem anderen, auf freie Punkte: sag einen Punkt, zum Beispiel 7. • Dann zieht man einen Stein entlang einer Linie zum nächsten freien Punkt: sag von 7 nach 8. • Drei in einer Reihe sind eine Mühle: nimm einen Stein des anderen - keinen aus einer Mühle, außer alle stehen in Mühlen. • Mit drei Steinen darf man auf jeden freien Punkt springen. • Weniger als drei Steine oder kein Zug verliert. Fünfzig Züge ohne geschlagenen Stein sind unentschieden. • Auf einem echten Brett: zieh Emkays Steine, wie es sagt."
+}

@@ -1,0 +1,22 @@
+{
+ "mill.title": "Errota",
+ "mill.game": "Jokoa",
+ "mill.none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+ "mill.playing": "Jokoa martxan dago.",
+ "mill.play": "Jokatu gailuan",
+ "mill.started": "Gailuan hasten da.",
+ "mill.reset": "Hasi berriro",
+ "mill.was_reset": "Gordetako jokoa ezabatu da.",
+ "mill.confirm_reset": "Gordetako jokoa ezabatu?",
+ "mill.stop": "Gelditu jokoa",
+ "mill.settings": "Ezarpenak",
+ "mill.pictures": "Erakutsi irudiak",
+ "mill.layout": "Pantailaren norabidea",
+ "mill.layout_auto": "Pantaila dagoen bezala",
+ "mill.layout_portrait": "Bertikala",
+ "mill.layout_landscape": "Horizontala",
+ "mill.pieces": "Fitxak (zu – Emkay)",
+ "mill.level": "Maila",
+ "mill.intro": "Errota-jokoa Emkayren aurka ahotsez. Jarri zure bederatzi fitxak, mugitu lerroetan zehar, egin errotak eta kendu Emkayren fitxak. Puntuak 1etik 24ra zenbakituta daude - jokatu pantailan, edo zure taulan Emkayk bere mugimenduak esaten dituen bitartean. Esan \"jokatu Errota\".",
+ "mill.rules": "Arauak • Zuk zuriekin jokatzen duzu, Emkayk beltzekin, eta zu hasten zara. Puntuak 1etik 24ra zenbakituta daude, pantailan bezala. • Lehenik bakoitzak bederatzi fitxa jartzen ditu, banan-banan, puntu hutsetan: esan puntu bat, adibidez 7. • Gero fitxa bat lerro batean zehar hurrengo puntu hutsera mugitzen da: esan 7tik 8ra. • Hiru lerroan errota da: kendu bestearen fitxa bat - ez errota bateko bat, denak errotan ez badaude. • Hiru fitxa geratzen direnean, edozein puntu hutsera hega egin daiteke. • Hiru fitxa baino gutxiago, edo mugimendurik ez, galtzen du. Berrogeita hamar mugimendu fitxarik kendu gabe berdinketa da. • Benetako taula batean: mugitu Emkayren fitxak berak esaten duen bezala."
+}

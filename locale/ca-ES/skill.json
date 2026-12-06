@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Marro",
+  "description": "El joc del marro contra l'Emkay amb la veu. Col·loca les teves nou fitxes, mou-les per les línies, fes marros i treu les fitxes de l'Emkay. Els punts estan numerats de l'1 al 24 - juga a la pantalla, o al teu propi tauler mentre l'Emkay diu les seves jugades. Digues \"juga al Marro\".",
+  "examples": [
+    "juga al Marro",
+    "7",
+    "de 7 a 8",
+    "treu la 15",
+    "on són les teves fitxes",
+    "quina ha estat la teva jugada",
+    "juga a un Marro fàcil",
+    "deixa de jugar"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}

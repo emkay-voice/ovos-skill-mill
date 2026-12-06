@@ -1,0 +1,22 @@
+{
+ "mill.title": "Trilha",
+ "mill.game": "O jogo",
+ "mill.none": "Nenhum jogo salvo – diga jogar para começar um.",
+ "mill.playing": "O jogo está em andamento.",
+ "mill.play": "Jogar no aparelho",
+ "mill.started": "Começa no aparelho.",
+ "mill.reset": "Começar de novo",
+ "mill.was_reset": "O jogo salvo foi apagado.",
+ "mill.confirm_reset": "Apagar o jogo salvo?",
+ "mill.stop": "Parar o jogo",
+ "mill.settings": "Configurações",
+ "mill.pictures": "Mostrar imagens",
+ "mill.layout": "Orientação da tela",
+ "mill.layout_auto": "Como a tela está",
+ "mill.layout_portrait": "Retrato",
+ "mill.layout_landscape": "Paisagem",
+ "mill.pieces": "Peças (você – Emkay)",
+ "mill.level": "Nível",
+ "mill.intro": "Trilha contra a Emkay com a voz. Coloque suas nove peças, mova-as pelas linhas, faça trilhas e tire as peças da Emkay. Os pontos são numerados de 1 a 24 - jogue na tela, ou no seu próprio tabuleiro enquanto a Emkay diz suas jogadas. Diga \"jogar Trilha\".",
+ "mill.rules": "Regras • Você joga com as brancas, a Emkay com as pretas, e você começa. Os pontos são numerados de 1 a 24, como na tela. • Primeiro cada um coloca nove peças, uma de cada vez, em pontos vazios: diga um ponto, por exemplo 7. • Depois se move uma peça por uma linha até o próximo ponto vazio: diga de 7 para 8. • Três em linha é uma trilha: tire uma peça do outro - não uma de uma trilha, a menos que todas estejam. • Com três peças, pode-se voar para qualquer ponto vazio. • Menos de três peças, ou nenhuma jogada, perde. Cinquenta jogadas sem tirar peça é empate. • Num tabuleiro de verdade: mova as peças da Emkay como ela disser."
+}

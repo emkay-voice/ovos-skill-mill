@@ -1,0 +1,158 @@
+{
+ "lang": "fr",
+ "title": "Moulin",
+ "names": [
+  "moulin",
+  "jeu du moulin",
+  "le jeu du moulin",
+  "marelle",
+  "nine men's morris"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "pour les enfants"
+  ],
+  "hard": [
+   "difficile",
+   "dur"
+  ]
+ },
+ "help": [
+  "aide",
+  "comment on joue",
+  "qu'est-ce que je dois faire",
+  "règles"
+ ],
+ "where_mine": [
+  "où sont mes pions",
+  "mes pions",
+  "où suis-je"
+ ],
+ "where_yours": [
+  "où sont tes pions",
+  "tes pions",
+  "où es-tu"
+ ],
+ "repeat": [
+  "répète",
+  "redis-le",
+  "qu'est-ce que tu as fait",
+  "quel était ton coup",
+  "ton coup"
+ ],
+ "status_q": [
+  "combien de pions",
+  "le score",
+  "où j'en suis",
+  "statut"
+ ],
+ "quit": [
+  "arrête de jouer",
+  "quitte le jeu",
+  "je veux arrêter",
+  "mets le jeu en pause",
+  "arrête le jeu"
+ ],
+ "restart": [
+  "recommence",
+  "depuis le début",
+  "nouvelle partie"
+ ],
+ "say": {
+  "intro": "Bienvenue au jeu du Moulin !",
+  "welcome_back": "Bon retour au jeu du Moulin.",
+  "bye": "La partie est sauvegardée. Dis joue au Moulin pour continuer.",
+  "list": "{items} et {last}",
+  "none": "aucun",
+  "rules": "Tu joues les blancs, je joue les noirs, et tu commences. Les points sont numérotés de 1 à 24, rangée par rangée, comme à l'écran. D'abord, nous posons nos neuf pions, un à la fois. Ensuite, nous les déplaçons le long des lignes. Trois en ligne font un moulin, et on prend alors un pion de l'autre. Tu joues sur un vrai plateau ? Alors déplace mes pions comme je le dis.",
+  "your_place": "Il te reste {hand} pions à poser. Où en poses-tu un ?",
+  "your_move": "À toi : dis d'où à où, par exemple de 7 à 8.",
+  "your_fly": "Il te reste trois pions, tu peux donc sauter : dis d'où vers n'importe quel point libre.",
+  "you_can_fly": "Il te reste trois pions - maintenant tu peux sauter sur n'importe quel point libre.",
+  "i_place": [
+   "Je pose sur {to}.",
+   "Je prends {to}."
+  ],
+  "i_move": "Je vais de {frm} à {to}.",
+  "i_take": "Moulin ! Je prends ton pion sur {take}.",
+  "you_mill": "Un moulin ! Lequel de mes pions prends-tu ?",
+  "you_took": "Tu prends mon pion sur {p}.",
+  "not_empty": "{p} n'est pas libre.",
+  "not_yours": "Il n'y a pas de pion à toi sur {p}.",
+  "not_mine": "Il n'y a pas de pion à moi sur {p}.",
+  "not_neighbour": "{frm} et {to} ne sont pas voisins - déplace-toi le long d'une ligne jusqu'au point suivant.",
+  "cannot_take_mill": "Mon pion sur {p} est dans un moulin, tu ne peux pas le prendre. Prends-en un autre.",
+  "say_point": "Dis un point de 1 à 24.",
+  "say_from_to": "Dis d'où à où, par exemple de 7 à 8.",
+  "status": "Tu as {you} pions, j'en ai {me}.",
+  "yours_are": "Tes pions sont sur {points}.",
+  "mine_are": "Mes pions sont sur {points}.",
+  "won": [
+   "Tu as gagné ! Bien joué - je ne peux plus bouger.",
+   "Tu as gagné ! Un vrai maître du moulin."
+  ],
+  "lost": "J'ai gagné ! C'était une belle partie - dis nouvelle partie pour en refaire une.",
+  "draw": "Cinquante coups sans prise - c'est match nul.",
+  "help": "Poser : dis un point, par exemple 7. Déplacer : dis d'où à où, par exemple de 7 à 8. Prendre : après un moulin, dis lequel de mes pions tu prends. Tu peux aussi demander où sont mes pions, où sont les tiens, ou quel était mon coup."
+ },
+ "panel": {
+  "you": "Toi",
+  "emkay": "Emkay",
+  "to_place": "à poser",
+  "your_turn": "À toi",
+  "take": "Prends un pion !",
+  "won": "Tu as gagné !",
+  "lost": "Emkay a gagné",
+  "draw": "Match nul"
+ },
+ "store": {
+  "name": "Moulin",
+  "description": "Le jeu du moulin contre Emkay, à la voix. Pose tes neuf pions, déplace-les le long des lignes, fais des moulins et prends les pions d'Emkay. Les points sont numérotés de 1 à 24 - joue à l'écran, ou sur ton propre plateau pendant qu'Emkay annonce ses coups. Dis \"joue au Moulin\".",
+  "examples": [
+   "joue au Moulin",
+   "7",
+   "de 7 à 8",
+   "prends 15",
+   "où sont tes pions",
+   "quel était ton coup",
+   "joue à un Moulin facile",
+   "arrête de jouer"
+  ]
+ },
+ "cp": {
+  "title": "Moulin",
+  "game": "La partie",
+  "none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+  "playing": "La partie est en cours.",
+  "play": "Jouer sur l'appareil",
+  "started": "Elle démarre sur l'appareil.",
+  "reset": "Recommencer",
+  "was_reset": "La partie sauvegardée est supprimée.",
+  "confirm_reset": "Supprimer la partie sauvegardée ?",
+  "stop": "Arrêter la partie",
+  "settings": "Réglages",
+  "pictures": "Afficher les images",
+  "layout": "Orientation de l'écran",
+  "layout_auto": "Comme l'écran est posé",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Paysage",
+  "pieces": "Pions (toi – Emkay)",
+  "level": "Niveau"
+ },
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles"
+ ],
+ "rules_heading": "Règles",
+ "rules_page": [
+  "Tu joues les blancs, Emkay les noirs, et tu commences. Les points sont numérotés de 1 à 24, comme à l'écran.",
+  "D'abord, chacun pose neuf pions, un à la fois, sur des points libres : dis un point, par exemple 7.",
+  "Ensuite, on déplace un pion le long d'une ligne jusqu'au point libre suivant : dis de 7 à 8.",
+  "Trois en ligne font un moulin : prends un pion de l'autre - pas un pion d'un moulin, sauf s'ils y sont tous.",
+  "Avec trois pions, on peut sauter sur n'importe quel point libre.",
+  "Moins de trois pions, ou aucun coup possible, c'est perdu. Cinquante coups sans prise, c'est match nul.",
+  "Sur un vrai plateau : déplace les pions d'Emkay comme il le dit."
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "mill.title": "Molino",
+ "mill.game": "La partida",
+ "mill.none": "No hay partida guardada – di juega para empezar una.",
+ "mill.playing": "La partida está en curso.",
+ "mill.play": "Jugar en el dispositivo",
+ "mill.started": "Empieza en el dispositivo.",
+ "mill.reset": "Empezar de nuevo",
+ "mill.was_reset": "La partida guardada se ha borrado.",
+ "mill.confirm_reset": "¿Borrar la partida guardada?",
+ "mill.stop": "Parar la partida",
+ "mill.settings": "Ajustes",
+ "mill.pictures": "Mostrar imágenes",
+ "mill.layout": "Orientación de la pantalla",
+ "mill.layout_auto": "Según la pantalla",
+ "mill.layout_portrait": "Vertical",
+ "mill.layout_landscape": "Horizontal",
+ "mill.pieces": "Fichas (tú – Emkay)",
+ "mill.level": "Nivel",
+ "mill.intro": "El juego del molino contra Emkay con la voz. Coloca tus nueve fichas, muévelas por las líneas, haz molinos y quita las fichas de Emkay. Los puntos están numerados del 1 al 24 - juega en la pantalla, o en tu propio tablero mientras Emkay dice sus jugadas. Di \"juega al Molino\".",
+ "mill.rules": "Reglas • Tú juegas con blancas, Emkay con negras, y empiezas tú. Los puntos están numerados del 1 al 24, como en la pantalla. • Primero cada uno coloca nueve fichas, una a una, en puntos libres: di un punto, por ejemplo 7. • Luego se mueve una ficha por una línea al siguiente punto libre: di de 7 a 8. • Tres en línea es un molino: quita una ficha del otro - no una de un molino, salvo que todas lo estén. • Con tres fichas se puede saltar a cualquier punto libre. • Menos de tres fichas, o ninguna jugada, pierde. Cincuenta jugadas sin quitar ficha es empate. • En un tablero de verdad: mueve las fichas de Emkay como diga."
+}

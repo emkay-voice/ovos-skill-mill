@@ -1,0 +1,22 @@
+{
+ "mill.title": "Mølle",
+ "mill.game": "Spillet",
+ "mill.none": "Ingen lagret spill – si spill for å starte et.",
+ "mill.playing": "Spillet er i gang nå.",
+ "mill.play": "Spill på enheten",
+ "mill.started": "Det starter på enheten.",
+ "mill.reset": "Begynn på nytt",
+ "mill.was_reset": "Det lagrede spillet er borte.",
+ "mill.confirm_reset": "Kaste det lagrede spillet?",
+ "mill.stop": "Stopp spillet",
+ "mill.settings": "Innstillinger",
+ "mill.pictures": "Vis bilder",
+ "mill.layout": "Skjermretning",
+ "mill.layout_auto": "Slik skjermen står",
+ "mill.layout_portrait": "Stående",
+ "mill.layout_landscape": "Liggende",
+ "mill.pieces": "Brikker (du – Emkay)",
+ "mill.level": "Nivå",
+ "mill.intro": "Mølle mot Emkay med stemmen. Legg de ni brikkene dine, flytt dem langs strekene, lag møller og ta Emkays brikker. Punktene har numrene 1 til 24 - spill på skjermen, eller på ditt eget brett mens Emkay sier trekkene sine. Si \"spill Mølle\".",
+ "mill.rules": "Regler • Du spiller hvit, Emkay spiller svart, og du begynner. Punktene har numrene 1 til 24, som på skjermen. • Først legger hver ni brikker, én om gangen, på tomme punkter: si et punkt, for eksempel 7. • Så flytter man en brikke langs en strek til neste tomme punkt: si fra 7 til 8. • Tre på rad er en mølle: ta en av den andres brikker - ikke en i en mølle, med mindre alle er det. • Med tre brikker igjen kan man fly til et hvilket som helst tomt punkt. • Færre enn tre brikker, eller ingen trekk, taper. Femti trekk uten at en brikke tas er uavgjort. • På et ekte brett: flytt Emkays brikker slik den sier."
+}

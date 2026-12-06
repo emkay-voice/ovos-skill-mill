@@ -1,0 +1,158 @@
+{
+ "lang": "es",
+ "title": "Molino",
+ "names": [
+  "molino",
+  "juego del molino",
+  "el juego del molino",
+  "nine men's morris"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para niños"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "help": [
+  "ayuda",
+  "cómo se juega",
+  "qué tengo que hacer",
+  "reglas"
+ ],
+ "where_mine": [
+  "dónde están mis fichas",
+  "mis fichas",
+  "dónde estoy"
+ ],
+ "where_yours": [
+  "dónde están tus fichas",
+  "tus fichas",
+  "dónde estás"
+ ],
+ "repeat": [
+  "repite",
+  "dilo otra vez",
+  "qué has hecho",
+  "cuál fue tu jugada",
+  "tu jugada"
+ ],
+ "status_q": [
+  "cuántas fichas",
+  "marcador",
+  "cómo voy",
+  "estado"
+ ],
+ "quit": [
+  "deja de jugar",
+  "sal del juego",
+  "quiero parar",
+  "pausa el juego",
+  "para el juego"
+ ],
+ "restart": [
+  "empieza de nuevo",
+  "desde el principio",
+  "juego nuevo"
+ ],
+ "say": {
+  "intro": "¡Bienvenido al Molino!",
+  "welcome_back": "Bienvenido de nuevo al Molino.",
+  "bye": "La partida está guardada. Di juega al Molino para seguir.",
+  "list": "{items} y {last}",
+  "none": "ninguna",
+  "rules": "Tú juegas con blancas, yo con negras, y empiezas tú. Los puntos están numerados del 1 al 24, fila por fila, como en la pantalla. Primero colocamos nuestras nueve fichas, una a una. Luego las movemos por las líneas. Tres en línea es un molino, y entonces se quita una ficha del otro. ¿Juegas en un tablero de verdad? Entonces mueve mis fichas como yo diga.",
+  "your_place": "Te quedan {hand} fichas por colocar. ¿Dónde pones una?",
+  "your_move": "Tu jugada: di de dónde a dónde, por ejemplo de 7 a 8.",
+  "your_fly": "Te quedan tres fichas, así que puedes saltar: di de dónde a cualquier punto libre.",
+  "you_can_fly": "Te quedan tres fichas - ahora puedes saltar a cualquier punto libre.",
+  "i_place": [
+   "Coloco en {to}.",
+   "Me quedo con {to}."
+  ],
+  "i_move": "Muevo de {frm} a {to}.",
+  "i_take": "¡Molino! Te quito la ficha de {take}.",
+  "you_mill": "¡Un molino! ¿Qué ficha mía quitas?",
+  "you_took": "Me quitas la ficha de {p}.",
+  "not_empty": "{p} no está libre.",
+  "not_yours": "No tienes ninguna ficha en {p}.",
+  "not_mine": "No tengo ninguna ficha en {p}.",
+  "not_neighbour": "{frm} y {to} no están juntos - muévete por una línea al punto siguiente.",
+  "cannot_take_mill": "Mi ficha de {p} está en un molino, no la puedes quitar. Quita otra.",
+  "say_point": "Di un punto del 1 al 24.",
+  "say_from_to": "Di de dónde a dónde, por ejemplo de 7 a 8.",
+  "status": "Tú tienes {you} fichas, yo tengo {me}.",
+  "yours_are": "Tus fichas están en {points}.",
+  "mine_are": "Mis fichas están en {points}.",
+  "won": [
+   "¡Has ganado! Bien jugado - ya no puedo mover.",
+   "¡Has ganado! Un auténtico maestro del molino."
+  ],
+  "lost": "¡He ganado! Ha sido una buena partida - di juego nuevo para otra.",
+  "draw": "Cincuenta jugadas sin quitar ninguna ficha - es empate.",
+  "help": "Colocar: di un punto, por ejemplo 7. Mover: di de dónde a dónde, por ejemplo de 7 a 8. Quitar: después de un molino, di qué ficha mía quitas. También puedes preguntar dónde están mis fichas, dónde están las tuyas, o cuál fue mi jugada."
+ },
+ "panel": {
+  "you": "Tú",
+  "emkay": "Emkay",
+  "to_place": "por colocar",
+  "your_turn": "Tu turno",
+  "take": "¡Quita una ficha!",
+  "won": "¡Has ganado!",
+  "lost": "Emkay ha ganado",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Molino",
+  "description": "El juego del molino contra Emkay con la voz. Coloca tus nueve fichas, muévelas por las líneas, haz molinos y quita las fichas de Emkay. Los puntos están numerados del 1 al 24 - juega en la pantalla, o en tu propio tablero mientras Emkay dice sus jugadas. Di \"juega al Molino\".",
+  "examples": [
+   "juega al Molino",
+   "7",
+   "de 7 a 8",
+   "quita la 15",
+   "dónde están tus fichas",
+   "cuál fue tu jugada",
+   "juega a un Molino fácil",
+   "deja de jugar"
+  ]
+ },
+ "cp": {
+  "title": "Molino",
+  "game": "La partida",
+  "none": "No hay partida guardada – di juega para empezar una.",
+  "playing": "La partida está en curso.",
+  "play": "Jugar en el dispositivo",
+  "started": "Empieza en el dispositivo.",
+  "reset": "Empezar de nuevo",
+  "was_reset": "La partida guardada se ha borrado.",
+  "confirm_reset": "¿Borrar la partida guardada?",
+  "stop": "Parar la partida",
+  "settings": "Ajustes",
+  "pictures": "Mostrar imágenes",
+  "layout": "Orientación de la pantalla",
+  "layout_auto": "Según la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "pieces": "Fichas (tú – Emkay)",
+  "level": "Nivel"
+ },
+ "rules_q": [
+  "enseña las reglas",
+  "cuáles son las reglas",
+  "las reglas"
+ ],
+ "rules_heading": "Reglas",
+ "rules_page": [
+  "Tú juegas con blancas, Emkay con negras, y empiezas tú. Los puntos están numerados del 1 al 24, como en la pantalla.",
+  "Primero cada uno coloca nueve fichas, una a una, en puntos libres: di un punto, por ejemplo 7.",
+  "Luego se mueve una ficha por una línea al siguiente punto libre: di de 7 a 8.",
+  "Tres en línea es un molino: quita una ficha del otro - no una de un molino, salvo que todas lo estén.",
+  "Con tres fichas se puede saltar a cualquier punto libre.",
+  "Menos de tres fichas, o ninguna jugada, pierde. Cincuenta jugadas sin quitar ficha es empate.",
+  "En un tablero de verdad: mueve las fichas de Emkay como diga."
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-mill.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-mill",
+  "package_name": "ovos-skill-mill",
+  "pip_spec": "ovos-skill-mill",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Moulin",
+  "description": "Le jeu du moulin contre Emkay, à la voix. Pose tes neuf pions, déplace-les le long des lignes, fais des moulins et prends les pions d'Emkay. Les points sont numérotés de 1 à 24 - joue à l'écran, ou sur ton propre plateau pendant qu'Emkay annonce ses coups. Dis \"joue au Moulin\".",
+  "examples": [
+    "joue au Moulin",
+    "7",
+    "de 7 à 8",
+    "prends 15",
+    "où sont tes pions",
+    "quel était ton coup",
+    "joue à un Moulin facile",
+    "arrête de jouer"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png"
+}
