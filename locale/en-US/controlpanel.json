@@ -18,5 +18,7 @@
  "mill.pieces": "Pieces (you – Emkay)",
  "mill.level": "Level",
  "mill.intro": "Mill (Nine Men's Morris) against Emkay by voice. Place your nine pieces, move them along the lines, make mills and take Emkay's pieces. The points are numbered 1 to 24 - play on the screen, or on your own board with Emkay telling its moves. Say \"play Mill\".",
- "mill.rules": "Rules • You play white, Emkay plays black, and you begin. The points are numbered 1 to 24, as on the screen. • First you each place nine pieces, one at a time, on empty points: say a point, like 7. • Then you move a piece along a line to the next empty point: say from 7 to 8. • Three in a line is a mill: take one of the other's pieces - not one in a mill, unless all are. • With three pieces left you may fly to any empty point. • Fewer than three pieces, or no move, loses. Fifty moves without a piece taken is a draw. • On a real board: move Emkay's pieces as it says."
+ "mill.rules": "Rules • You play white, Emkay plays black, and you begin. The points are numbered 1 to 24, as on the screen. • First you each place nine pieces, one at a time, on empty points: say a point, like 7. • Then you move a piece along a line to the next empty point: say from 7 to 8. • Three in a line is a mill: take one of the other's pieces - not one in a mill, unless all are. • With three pieces left you may fly to any empty point. • Fewer than three pieces, or no move, loses. Fifty moves without a piece taken is a draw. • On a real board: move Emkay's pieces as it says.",
+ "mill.answer_seconds": "Time to think (seconds)",
+ "mill.answer_seconds.hint": "How long it waits quietly for an answer – listening without the wake word – before a kind reminder."
 }

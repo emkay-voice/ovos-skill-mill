@@ -18,5 +18,7 @@
  "mill.pieces": "Brikker (dig – Emkay)",
  "mill.level": "Niveau",
  "mill.intro": "Mølle mod Emkay med stemmen. Læg dine ni brikker, flyt dem langs stregerne, lav møller og tag Emkays brikker. Punkterne har numrene 1 til 24 - spil på skærmen, eller på dit eget bræt, mens Emkay siger sine træk. Sig \"spil Mølle\".",
- "mill.rules": "Regler • Du spiller hvid, Emkay spiller sort, og du begynder. Punkterne har numrene 1 til 24, som på skærmen. • Først lægger I hver ni brikker, én ad gangen, på tomme punkter: sig et punkt, fx 7. • Så flytter man en brik langs en streg til næste tomme punkt: sig fra 7 til 8. • Tre på stribe er en mølle: tag en af den andens brikker - ikke en i en mølle, medmindre alle er det. • Med tre brikker tilbage må man flyve til et hvilket som helst tomt punkt. • Færre end tre brikker, eller intet træk, taber. Halvtreds træk uden at en brik tages er uafgjort. • På et rigtigt bræt: flyt Emkays brikker, som den siger."
+ "mill.rules": "Regler • Du spiller hvid, Emkay spiller sort, og du begynder. Punkterne har numrene 1 til 24, som på skærmen. • Først lægger I hver ni brikker, én ad gangen, på tomme punkter: sig et punkt, fx 7. • Så flytter man en brik langs en streg til næste tomme punkt: sig fra 7 til 8. • Tre på stribe er en mølle: tag en af den andens brikker - ikke en i en mølle, medmindre alle er det. • Med tre brikker tilbage må man flyve til et hvilket som helst tomt punkt. • Færre end tre brikker, eller intet træk, taber. Halvtreds træk uden at en brik tages er uafgjort. • På et rigtigt bræt: flyt Emkays brikker, som den siger.",
+ "mill.answer_seconds": "Betænkningstid (sekunder)",
+ "mill.answer_seconds.hint": "Hvor længe der ventes stille på et svar – og lyttes uden vækkeord – før en venlig påmindelse."
 }
