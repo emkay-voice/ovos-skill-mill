@@ -18,5 +18,7 @@
  "mill.pieces": "Pjäser (du – Emkay)",
  "mill.level": "Nivå",
  "mill.intro": "Kvarnspel mot Emkay med rösten. Lägg dina nio pjäser, flytta dem längs linjerna, bygg kvarnar och ta Emkays pjäser. Punkterna är numrerade 1 till 24 - spela på skärmen, eller på ditt eget bräde medan Emkay säger sina drag. Säg \"spela Kvarn\".",
- "mill.rules": "Regler • Du spelar vit, Emkay spelar svart, och du börjar. Punkterna är numrerade 1 till 24, som på skärmen. • Först lägger var och en nio pjäser, en i taget, på tomma punkter: säg en punkt, till exempel 7. • Sedan flyttar man en pjäs längs en linje till nästa tomma punkt: säg från 7 till 8. • Tre i rad är en kvarn: ta en av den andres pjäser - inte en i en kvarn, om inte alla är det. • Med tre pjäser kvar får man flyga till vilken tom punkt som helst. • Färre än tre pjäser, eller inget drag, förlorar. Femtio drag utan att en pjäs tas är oavgjort. • På ett riktigt bräde: flytta Emkays pjäser som den säger."
+ "mill.rules": "Regler • Du spelar vit, Emkay spelar svart, och du börjar. Punkterna är numrerade 1 till 24, som på skärmen. • Först lägger var och en nio pjäser, en i taget, på tomma punkter: säg en punkt, till exempel 7. • Sedan flyttar man en pjäs längs en linje till nästa tomma punkt: säg från 7 till 8. • Tre i rad är en kvarn: ta en av den andres pjäser - inte en i en kvarn, om inte alla är det. • Med tre pjäser kvar får man flyga till vilken tom punkt som helst. • Färre än tre pjäser, eller inget drag, förlorar. Femtio drag utan att en pjäs tas är oavgjort. • På ett riktigt bräde: flytta Emkays pjäser som den säger.",
+ "mill.answer_seconds": "Betänketid (sekunder)",
+ "mill.answer_seconds.hint": "Hur länge den väntar tyst på ett svar – och lyssnar utan väckningsord – innan en vänlig påminnelse."
 }
