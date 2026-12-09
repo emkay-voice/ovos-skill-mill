@@ -1,11 +1,11 @@
-# <img src='icon.png' card_color='#5B3A1E' width='50' height='50' style='vertical-align:bottom'/> Mill
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/icon.png' card_color='#5B3A1E' width='50' height='50' style='vertical-align:bottom'/> Mill
 
 **Mill (Nine Men's Morris) against Emkay, by voice.** Place your nine pieces, move them along the
 lines, make mills and take Emkay's pieces. The points are numbered 1 to 24, so a move is just
 *"7"* or *"from 7 to 8"*. Play on the screen – or on your own board, and move Emkay's pieces as it
 says. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Mill on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Mill on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/screenshot.png' alt='Mill on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-mill/main/screenshot-portrait.png' alt='Mill on a standing screen' height='300'/>
 
 ## Examples
 
