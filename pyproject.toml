@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-mill"
-version = "0.1.0a5"
+version = "0.1.0a6"
 description = "Mill (Nine Men's Morris) against Emkay by voice: place, move and take on points 1-24. With pictures. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
